@@ -1,0 +1,2809 @@
+{
+  "EVAL_001": {
+    "case_id": "EVAL_001",
+    "fact_alternatives": [
+      {
+        "fact_id": "EVAL_001_F01",
+        "interchangeable_for_this_fact": [
+          "RAG_GUIDELINE_1",
+          "RAG_INTRO_6"
+        ]
+      },
+      {
+        "fact_id": "EVAL_001_F02",
+        "interchangeable_for_this_fact": [
+          "RAG_GROUP_1"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "RAG_GUIDELINE_1": [
+        "EVAL_001_F01"
+      ],
+      "RAG_INTRO_6": [
+        "EVAL_001_F01"
+      ],
+      "RAG_GROUP_1": [
+        "EVAL_001_F02"
+      ]
+    },
+    "minimum_complementary_sources": 2,
+    "example_minimum_cover": [
+      "RAG_GUIDELINE_1",
+      "RAG_GROUP_1"
+    ]
+  },
+  "EVAL_002": {
+    "case_id": "EVAL_002",
+    "fact_alternatives": [
+      {
+        "fact_id": "EVAL_002_F01",
+        "interchangeable_for_this_fact": [
+          "RAG_MACRO_1"
+        ]
+      },
+      {
+        "fact_id": "EVAL_002_F02",
+        "interchangeable_for_this_fact": [
+          "RAG_MACRO_2"
+        ]
+      },
+      {
+        "fact_id": "EVAL_002_F03",
+        "interchangeable_for_this_fact": [
+          "RAG_MACRO_3"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "RAG_MACRO_1": [
+        "EVAL_002_F01"
+      ],
+      "RAG_MACRO_2": [
+        "EVAL_002_F02"
+      ],
+      "RAG_MACRO_3": [
+        "EVAL_002_F03"
+      ]
+    },
+    "minimum_complementary_sources": 3,
+    "example_minimum_cover": [
+      "RAG_MACRO_1",
+      "RAG_MACRO_2",
+      "RAG_MACRO_3"
+    ]
+  },
+  "EVAL_003": {
+    "case_id": "EVAL_003",
+    "fact_alternatives": [
+      {
+        "fact_id": "EVAL_003_F01",
+        "interchangeable_for_this_fact": [
+          "RAG_PROTEIN_2"
+        ]
+      },
+      {
+        "fact_id": "EVAL_003_F02",
+        "interchangeable_for_this_fact": [
+          "RAG_PROTEIN_2"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "RAG_PROTEIN_2": [
+        "EVAL_003_F01",
+        "EVAL_003_F02"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "RAG_PROTEIN_2"
+    ]
+  },
+  "EVAL_004": {
+    "case_id": "EVAL_004",
+    "fact_alternatives": [
+      {
+        "fact_id": "EVAL_004_F01",
+        "interchangeable_for_this_fact": [
+          "rag_soluble_vs_insoluble_fiber_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_004_F02",
+        "interchangeable_for_this_fact": [
+          "rag_fiber_001",
+          "rag_soluble_vs_insoluble_fiber_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_004_F03",
+        "interchangeable_for_this_fact": [
+          "RAG_CARB_2"
+        ]
+      },
+      {
+        "fact_id": "EVAL_004_F04",
+        "interchangeable_for_this_fact": [
+          "RAG_CARB_2"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "rag_soluble_vs_insoluble_fiber_001": [
+        "EVAL_004_F01",
+        "EVAL_004_F02"
+      ],
+      "rag_fiber_001": [
+        "EVAL_004_F02"
+      ],
+      "RAG_CARB_2": [
+        "EVAL_004_F03",
+        "EVAL_004_F04"
+      ]
+    },
+    "minimum_complementary_sources": 2,
+    "example_minimum_cover": [
+      "rag_soluble_vs_insoluble_fiber_001",
+      "RAG_CARB_2"
+    ]
+  },
+  "EVAL_005": {
+    "case_id": "EVAL_005",
+    "fact_alternatives": [
+      {
+        "fact_id": "EVAL_005_F01",
+        "interchangeable_for_this_fact": [
+          "RAG_VITAMIN_1"
+        ]
+      },
+      {
+        "fact_id": "EVAL_005_F02",
+        "interchangeable_for_this_fact": [
+          "RAG_VITAMIN_1"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "RAG_VITAMIN_1": [
+        "EVAL_005_F01",
+        "EVAL_005_F02"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "RAG_VITAMIN_1"
+    ]
+  },
+  "EVAL_006": {
+    "case_id": "EVAL_006",
+    "fact_alternatives": [
+      {
+        "fact_id": "EVAL_006_F01",
+        "interchangeable_for_this_fact": [
+          "RAG_IRON_3",
+          "RAG_IRON_7",
+          "RAG_FULL_3",
+          "rag_iron_002"
+        ]
+      },
+      {
+        "fact_id": "EVAL_006_F02",
+        "interchangeable_for_this_fact": [
+          "RAG_IRON_3",
+          "RAG_IRON_7",
+          "RAG_FULL_3"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "RAG_IRON_3": [
+        "EVAL_006_F01",
+        "EVAL_006_F02"
+      ],
+      "RAG_IRON_7": [
+        "EVAL_006_F01",
+        "EVAL_006_F02"
+      ],
+      "RAG_FULL_3": [
+        "EVAL_006_F01",
+        "EVAL_006_F02"
+      ],
+      "rag_iron_002": [
+        "EVAL_006_F01"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "RAG_IRON_3"
+    ]
+  },
+  "EVAL_007": {
+    "case_id": "EVAL_007",
+    "fact_alternatives": [
+      {
+        "fact_id": "EVAL_007_F01",
+        "interchangeable_for_this_fact": [
+          "RAG_DO_1",
+          "RAG_IRON_2",
+          "RAG_FULL_2",
+          "rag_iron_002",
+          "rag_iron_bioavailability_logic_001",
+          "rag_iron_absorption_heme_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_007_F02",
+        "interchangeable_for_this_fact": [
+          "RAG_IRON_2",
+          "RAG_FULL_2",
+          "rag_iron_bioavailability_logic_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_007_F03",
+        "interchangeable_for_this_fact": [
+          "rag_iron_bioavailability_logic_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "RAG_DO_1": [
+        "EVAL_007_F01"
+      ],
+      "RAG_IRON_2": [
+        "EVAL_007_F01",
+        "EVAL_007_F02"
+      ],
+      "RAG_FULL_2": [
+        "EVAL_007_F01",
+        "EVAL_007_F02"
+      ],
+      "rag_iron_002": [
+        "EVAL_007_F01"
+      ],
+      "rag_iron_bioavailability_logic_001": [
+        "EVAL_007_F01",
+        "EVAL_007_F02",
+        "EVAL_007_F03"
+      ],
+      "rag_iron_absorption_heme_001": [
+        "EVAL_007_F01"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "rag_iron_bioavailability_logic_001"
+    ]
+  },
+  "EVAL_008": {
+    "case_id": "EVAL_008",
+    "fact_alternatives": [
+      {
+        "fact_id": "EVAL_008_F01",
+        "interchangeable_for_this_fact": [
+          "rag_super_nutrients_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_008_F02",
+        "interchangeable_for_this_fact": [
+          "rag_super_nutrients_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_008_F03",
+        "interchangeable_for_this_fact": [
+          "rag_super_nutrients_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_008_F04",
+        "interchangeable_for_this_fact": [
+          "rag_super_nutrients_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "rag_super_nutrients_001": [
+        "EVAL_008_F01",
+        "EVAL_008_F02",
+        "EVAL_008_F03",
+        "EVAL_008_F04"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "rag_super_nutrients_001"
+    ]
+  },
+  "EVAL_009": {
+    "case_id": "EVAL_009",
+    "fact_alternatives": [
+      {
+        "fact_id": "EVAL_009_F01",
+        "interchangeable_for_this_fact": [
+          "RAG_MINERAL_1"
+        ]
+      },
+      {
+        "fact_id": "EVAL_009_F02",
+        "interchangeable_for_this_fact": [
+          "RAG_MINERAL_1",
+          "RAG_MINERAL_2"
+        ]
+      },
+      {
+        "fact_id": "EVAL_009_F03",
+        "interchangeable_for_this_fact": [
+          "RAG_MINERAL_1"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "RAG_MINERAL_1": [
+        "EVAL_009_F01",
+        "EVAL_009_F02",
+        "EVAL_009_F03"
+      ],
+      "RAG_MINERAL_2": [
+        "EVAL_009_F02"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "RAG_MINERAL_1"
+    ]
+  },
+  "EVAL_010": {
+    "case_id": "EVAL_010",
+    "fact_alternatives": [
+      {
+        "fact_id": "EVAL_010_F01",
+        "interchangeable_for_this_fact": [
+          "RAG3002",
+          "goal_complementary_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_010_F02",
+        "interchangeable_for_this_fact": [
+          "RAG3002",
+          "RAG_BF_9"
+        ]
+      },
+      {
+        "fact_id": "EVAL_010_F03",
+        "interchangeable_for_this_fact": [
+          "RAG3001",
+          "goal_complementary_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "RAG3002": [
+        "EVAL_010_F01",
+        "EVAL_010_F02"
+      ],
+      "goal_complementary_001": [
+        "EVAL_010_F01",
+        "EVAL_010_F03"
+      ],
+      "RAG_BF_9": [
+        "EVAL_010_F02"
+      ],
+      "RAG3001": [
+        "EVAL_010_F03"
+      ]
+    },
+    "minimum_complementary_sources": 2,
+    "example_minimum_cover": [
+      "RAG3002",
+      "goal_complementary_001"
+    ]
+  },
+  "EVAL_011": {
+    "case_id": "EVAL_011",
+    "fact_alternatives": [
+      {
+        "fact_id": "EVAL_011_F01",
+        "interchangeable_for_this_fact": [
+          "RAG_INF_1"
+        ]
+      },
+      {
+        "fact_id": "EVAL_011_F02",
+        "interchangeable_for_this_fact": [
+          "RAG_INF_1"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "RAG_INF_1": [
+        "EVAL_011_F01",
+        "EVAL_011_F02"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "RAG_INF_1"
+    ]
+  },
+  "EVAL_012": {
+    "case_id": "EVAL_012",
+    "fact_alternatives": [
+      {
+        "fact_id": "EVAL_012_F01",
+        "interchangeable_for_this_fact": [
+          "RAG_INF_2"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "RAG_INF_2": [
+        "EVAL_012_F01"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "RAG_INF_2"
+    ]
+  },
+  "EVAL_013": {
+    "case_id": "EVAL_013",
+    "fact_alternatives": [
+      {
+        "fact_id": "EVAL_013_F01",
+        "interchangeable_for_this_fact": [
+          "RAG_INF_FULL_17"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "RAG_INF_FULL_17": [
+        "EVAL_013_F01"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "RAG_INF_FULL_17"
+    ]
+  },
+  "EVAL_014": {
+    "case_id": "EVAL_014",
+    "fact_alternatives": [
+      {
+        "fact_id": "EVAL_014_F01",
+        "interchangeable_for_this_fact": [
+          "condition_readiness_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_014_F02",
+        "interchangeable_for_this_fact": [
+          "condition_readiness_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_014_F03",
+        "interchangeable_for_this_fact": [
+          "condition_readiness_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "condition_readiness_001": [
+        "EVAL_014_F01",
+        "EVAL_014_F02",
+        "EVAL_014_F03"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "condition_readiness_001"
+    ]
+  },
+  "EVAL_015": {
+    "case_id": "EVAL_015",
+    "fact_alternatives": [
+      {
+        "fact_id": "EVAL_015_F01",
+        "interchangeable_for_this_fact": [
+          "RAG_INF_11",
+          "goal_family_pot_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_015_F02",
+        "interchangeable_for_this_fact": [
+          "goal_family_pot_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_015_F03",
+        "interchangeable_for_this_fact": [
+          "goal_family_pot_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "RAG_INF_11": [
+        "EVAL_015_F01"
+      ],
+      "goal_family_pot_001": [
+        "EVAL_015_F01",
+        "EVAL_015_F02",
+        "EVAL_015_F03"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "goal_family_pot_001"
+    ]
+  },
+  "EVAL_016": {
+    "case_id": "EVAL_016",
+    "fact_alternatives": [
+      {
+        "fact_id": "EVAL_016_F01",
+        "interchangeable_for_this_fact": [
+          "condition_toddler_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_016_F02",
+        "interchangeable_for_this_fact": [
+          "condition_picky_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "condition_toddler_001": [
+        "EVAL_016_F01"
+      ],
+      "condition_picky_001": [
+        "EVAL_016_F02"
+      ]
+    },
+    "minimum_complementary_sources": 2,
+    "example_minimum_cover": [
+      "condition_toddler_001",
+      "condition_picky_001"
+    ]
+  },
+  "EVAL_017": {
+    "case_id": "EVAL_017",
+    "fact_alternatives": [
+      {
+        "fact_id": "EVAL_017_F01",
+        "interchangeable_for_this_fact": [
+          "rag_behavioral_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "rag_behavioral_001": [
+        "EVAL_017_F01"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "rag_behavioral_001"
+    ]
+  },
+  "EVAL_018": {
+    "case_id": "EVAL_018",
+    "fact_alternatives": [
+      {
+        "fact_id": "EVAL_018_F01",
+        "interchangeable_for_this_fact": [
+          "food_rice_porridge_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_018_F02",
+        "interchangeable_for_this_fact": [
+          "food_rice_porridge_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "food_rice_porridge_001": [
+        "EVAL_018_F01",
+        "EVAL_018_F02"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "food_rice_porridge_001"
+    ]
+  },
+  "EVAL_027": {
+    "case_id": "EVAL_027",
+    "fact_alternatives": [
+      {
+        "fact_id": "EVAL_027_F01",
+        "interchangeable_for_this_fact": [
+          "rag_lactose_intolerance_vs_cmpa_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_027_F02",
+        "interchangeable_for_this_fact": [
+          "rag_lactose_intolerance_vs_cmpa_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "rag_lactose_intolerance_vs_cmpa_001": [
+        "EVAL_027_F01",
+        "EVAL_027_F02"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "rag_lactose_intolerance_vs_cmpa_001"
+    ]
+  },
+  "EVAL_028": {
+    "case_id": "EVAL_028",
+    "fact_alternatives": [
+      {
+        "fact_id": "EVAL_028_F01",
+        "interchangeable_for_this_fact": [
+          "RAG_IRON_6"
+        ]
+      },
+      {
+        "fact_id": "EVAL_028_F02",
+        "interchangeable_for_this_fact": [
+          "RAG_IRON_5",
+          "rag_iron_bioavailability_logic_001",
+          "rag_iron_absorption_heme_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_028_F03",
+        "interchangeable_for_this_fact": [
+          "RAG_IRON_2",
+          "RAG_FULL_2",
+          "RAG_DO_1",
+          "rag_iron_bioavailability_logic_001",
+          "rag_iron_absorption_heme_001",
+          "rag_iron_002"
+        ]
+      },
+      {
+        "fact_id": "EVAL_028_F04",
+        "interchangeable_for_this_fact": [
+          "RAG_IRON_3",
+          "RAG_FULL_3",
+          "RAG_IRON_7",
+          "rag_iron_002"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "RAG_IRON_6": [
+        "EVAL_028_F01"
+      ],
+      "RAG_IRON_5": [
+        "EVAL_028_F02"
+      ],
+      "rag_iron_bioavailability_logic_001": [
+        "EVAL_028_F02",
+        "EVAL_028_F03"
+      ],
+      "rag_iron_absorption_heme_001": [
+        "EVAL_028_F02",
+        "EVAL_028_F03"
+      ],
+      "RAG_IRON_2": [
+        "EVAL_028_F03"
+      ],
+      "RAG_FULL_2": [
+        "EVAL_028_F03"
+      ],
+      "RAG_DO_1": [
+        "EVAL_028_F03"
+      ],
+      "rag_iron_002": [
+        "EVAL_028_F03",
+        "EVAL_028_F04"
+      ],
+      "RAG_IRON_3": [
+        "EVAL_028_F04"
+      ],
+      "RAG_FULL_3": [
+        "EVAL_028_F04"
+      ],
+      "RAG_IRON_7": [
+        "EVAL_028_F04"
+      ]
+    },
+    "minimum_complementary_sources": 3,
+    "example_minimum_cover": [
+      "RAG_IRON_6",
+      "RAG_IRON_5",
+      "rag_iron_002"
+    ]
+  },
+  "EVAL_029": {
+    "case_id": "EVAL_029",
+    "fact_alternatives": [
+      {
+        "fact_id": "EVAL_029_F01",
+        "interchangeable_for_this_fact": [
+          "rag_hypo_osmolar_ors_benefits_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_029_F02",
+        "interchangeable_for_this_fact": [
+          "rag_hypo_osmolar_ors_benefits_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_029_F03",
+        "interchangeable_for_this_fact": [
+          "rag_hypo_osmolar_ors_benefits_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_029_F04",
+        "interchangeable_for_this_fact": [
+          "rag_hypo_osmolar_ors_benefits_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_029_F05",
+        "interchangeable_for_this_fact": [
+          "rag_hypo_osmolar_ors_benefits_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_029_F06",
+        "interchangeable_for_this_fact": [
+          "rag_hypo_osmolar_ors_benefits_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_029_F07",
+        "interchangeable_for_this_fact": [
+          "rag_hypo_osmolar_ors_benefits_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "rag_hypo_osmolar_ors_benefits_001": [
+        "EVAL_029_F01",
+        "EVAL_029_F02",
+        "EVAL_029_F03",
+        "EVAL_029_F04",
+        "EVAL_029_F05",
+        "EVAL_029_F06",
+        "EVAL_029_F07"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "rag_hypo_osmolar_ors_benefits_001"
+    ]
+  },
+  "EVAL_030": {
+    "case_id": "EVAL_030",
+    "fact_alternatives": [
+      {
+        "fact_id": "EVAL_030_F01",
+        "interchangeable_for_this_fact": [
+          "RAG3006",
+          "condition_illness_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_030_F02",
+        "interchangeable_for_this_fact": [
+          "condition_illness_001",
+          "RAG_BF_13"
+        ]
+      },
+      {
+        "fact_id": "EVAL_030_F03",
+        "interchangeable_for_this_fact": [
+          "condition_illness_001",
+          "RAG_BF_14"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "RAG3006": [
+        "EVAL_030_F01"
+      ],
+      "condition_illness_001": [
+        "EVAL_030_F01",
+        "EVAL_030_F02",
+        "EVAL_030_F03"
+      ],
+      "RAG_BF_13": [
+        "EVAL_030_F02"
+      ],
+      "RAG_BF_14": [
+        "EVAL_030_F03"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "condition_illness_001"
+    ]
+  },
+  "EVAL_031": {
+    "case_id": "EVAL_031",
+    "fact_alternatives": [
+      {
+        "fact_id": "EVAL_031_F01",
+        "interchangeable_for_this_fact": [
+          "condition_preterm_002"
+        ]
+      },
+      {
+        "fact_id": "EVAL_031_F02",
+        "interchangeable_for_this_fact": [
+          "food_preterm_milk_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_031_F03",
+        "interchangeable_for_this_fact": [
+          "food_preterm_milk_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_031_F04",
+        "interchangeable_for_this_fact": [
+          "food_preterm_milk_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "condition_preterm_002": [
+        "EVAL_031_F01"
+      ],
+      "food_preterm_milk_001": [
+        "EVAL_031_F02",
+        "EVAL_031_F03",
+        "EVAL_031_F04"
+      ]
+    },
+    "minimum_complementary_sources": 2,
+    "example_minimum_cover": [
+      "condition_preterm_002",
+      "food_preterm_milk_001"
+    ]
+  },
+  "EVAL_033": {
+    "case_id": "EVAL_033",
+    "fact_alternatives": [
+      {
+        "fact_id": "EVAL_033_F01",
+        "interchangeable_for_this_fact": [
+          "condition_illness_003"
+        ]
+      },
+      {
+        "fact_id": "EVAL_033_F02",
+        "interchangeable_for_this_fact": [
+          "condition_illness_003"
+        ]
+      },
+      {
+        "fact_id": "EVAL_033_F03",
+        "interchangeable_for_this_fact": [
+          "condition_illness_003"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "condition_illness_003": [
+        "EVAL_033_F01",
+        "EVAL_033_F02",
+        "EVAL_033_F03"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "condition_illness_003"
+    ]
+  },
+  "EVAL_035": {
+    "case_id": "EVAL_035",
+    "fact_alternatives": [
+      {
+        "fact_id": "EVAL_035_F01",
+        "interchangeable_for_this_fact": [
+          "condition_maternal_illness_001",
+          "RAG_BF_27"
+        ]
+      },
+      {
+        "fact_id": "EVAL_035_F02",
+        "interchangeable_for_this_fact": [
+          "RAG_BF_27"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "condition_maternal_illness_001": [
+        "EVAL_035_F01"
+      ],
+      "RAG_BF_27": [
+        "EVAL_035_F01",
+        "EVAL_035_F02"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "RAG_BF_27"
+    ]
+  },
+  "EVAL_037": {
+    "case_id": "EVAL_037",
+    "fact_alternatives": [
+      {
+        "fact_id": "EVAL_037_F01",
+        "interchangeable_for_this_fact": [
+          "rag_nut_allergy_specific_avoidance_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_037_F02",
+        "interchangeable_for_this_fact": [
+          "rag_nut_allergy_specific_avoidance_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_037_F03",
+        "interchangeable_for_this_fact": [
+          "rag_nut_allergy_specific_avoidance_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_037_F04",
+        "interchangeable_for_this_fact": [
+          "rag_nut_allergy_specific_avoidance_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "rag_nut_allergy_specific_avoidance_001": [
+        "EVAL_037_F01",
+        "EVAL_037_F02",
+        "EVAL_037_F03",
+        "EVAL_037_F04"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "rag_nut_allergy_specific_avoidance_001"
+    ]
+  },
+  "EVAL_038": {
+    "case_id": "EVAL_038",
+    "fact_alternatives": [
+      {
+        "fact_id": "EVAL_038_F01",
+        "interchangeable_for_this_fact": [
+          "rag_honey_infant_warning_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_038_F02",
+        "interchangeable_for_this_fact": [
+          "rag_honey_infant_warning_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "rag_honey_infant_warning_001": [
+        "EVAL_038_F01",
+        "EVAL_038_F02"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "rag_honey_infant_warning_001"
+    ]
+  },
+  "EVAL_039": {
+    "case_id": "EVAL_039",
+    "fact_alternatives": [
+      {
+        "fact_id": "EVAL_039_F01",
+        "interchangeable_for_this_fact": [
+          "rag_choking_hazard_foods_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_039_F02",
+        "interchangeable_for_this_fact": [
+          "rag_choking_hazard_foods_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_039_F03",
+        "interchangeable_for_this_fact": [
+          "rag_choking_hazard_foods_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_039_F04",
+        "interchangeable_for_this_fact": [
+          "rag_choking_hazard_foods_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_039_F05",
+        "interchangeable_for_this_fact": [
+          "rag_choking_hazard_foods_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_039_F06",
+        "interchangeable_for_this_fact": [
+          "rag_choking_hazard_foods_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_039_F07",
+        "interchangeable_for_this_fact": [
+          "rag_choking_hazard_foods_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_039_F08",
+        "interchangeable_for_this_fact": [
+          "rag_choking_hazard_foods_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_039_F09",
+        "interchangeable_for_this_fact": [
+          "rag_choking_hazard_foods_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_039_F10",
+        "interchangeable_for_this_fact": [
+          "rag_choking_hazard_foods_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_039_F11",
+        "interchangeable_for_this_fact": [
+          "rag_choking_hazard_foods_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_039_F12",
+        "interchangeable_for_this_fact": [
+          "rag_choking_hazard_foods_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_039_F13",
+        "interchangeable_for_this_fact": [
+          "rag_choking_hazard_foods_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "rag_choking_hazard_foods_001": [
+        "EVAL_039_F01",
+        "EVAL_039_F02",
+        "EVAL_039_F03",
+        "EVAL_039_F04",
+        "EVAL_039_F05",
+        "EVAL_039_F06",
+        "EVAL_039_F07",
+        "EVAL_039_F08",
+        "EVAL_039_F09",
+        "EVAL_039_F10",
+        "EVAL_039_F11",
+        "EVAL_039_F12",
+        "EVAL_039_F13"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "rag_choking_hazard_foods_001"
+    ]
+  },
+  "EVAL_040": {
+    "case_id": "EVAL_040",
+    "fact_alternatives": [
+      {
+        "fact_id": "EVAL_040_F01",
+        "interchangeable_for_this_fact": [
+          "fssai_handler_safety_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_040_F02",
+        "interchangeable_for_this_fact": [
+          "fssai_handler_safety_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "fssai_handler_safety_001": [
+        "EVAL_040_F01",
+        "EVAL_040_F02"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "fssai_handler_safety_001"
+    ]
+  },
+  "EVAL_041": {
+    "case_id": "EVAL_041",
+    "fact_alternatives": [
+      {
+        "fact_id": "EVAL_041_F01",
+        "interchangeable_for_this_fact": [
+          "fssai_water_ice_safety_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_041_F02",
+        "interchangeable_for_this_fact": [
+          "fssai_water_ice_safety_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_041_F03",
+        "interchangeable_for_this_fact": [
+          "fssai_water_ice_safety_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_041_F04",
+        "interchangeable_for_this_fact": [
+          "fssai_water_ice_safety_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "fssai_water_ice_safety_001": [
+        "EVAL_041_F01",
+        "EVAL_041_F02",
+        "EVAL_041_F03",
+        "EVAL_041_F04"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "fssai_water_ice_safety_001"
+    ]
+  },
+  "EVAL_042": {
+    "case_id": "EVAL_042",
+    "fact_alternatives": [
+      {
+        "fact_id": "EVAL_042_F01",
+        "interchangeable_for_this_fact": [
+          "fssai_hygiene_food_handling_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_042_F02",
+        "interchangeable_for_this_fact": [
+          "fssai_hygiene_food_handling_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_042_F03",
+        "interchangeable_for_this_fact": [
+          "fssai_hygiene_food_handling_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "fssai_hygiene_food_handling_001": [
+        "EVAL_042_F01",
+        "EVAL_042_F02",
+        "EVAL_042_F03"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "fssai_hygiene_food_handling_001"
+    ]
+  },
+  "EVAL_043": {
+    "case_id": "EVAL_043",
+    "fact_alternatives": [
+      {
+        "fact_id": "EVAL_043_F01",
+        "interchangeable_for_this_fact": [
+          "fssai_tiffin_safety_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_043_F02",
+        "interchangeable_for_this_fact": [
+          "fssai_tiffin_safety_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_043_F03",
+        "interchangeable_for_this_fact": [
+          "fssai_tiffin_safety_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_043_F04",
+        "interchangeable_for_this_fact": [
+          "fssai_tiffin_safety_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "fssai_tiffin_safety_001": [
+        "EVAL_043_F01",
+        "EVAL_043_F02",
+        "EVAL_043_F03",
+        "EVAL_043_F04"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "fssai_tiffin_safety_001"
+    ]
+  },
+  "EVAL_045": {
+    "case_id": "EVAL_045",
+    "fact_alternatives": [
+      {
+        "fact_id": "EVAL_045_F01",
+        "interchangeable_for_this_fact": [
+          "icmr_2020_energy_children_001",
+          "icmr_2020_v2_energy_table_004"
+        ]
+      },
+      {
+        "fact_id": "EVAL_045_F02",
+        "interchangeable_for_this_fact": [
+          "icmr_2020_energy_children_001",
+          "icmr_2020_v2_energy_table_004"
+        ]
+      },
+      {
+        "fact_id": "EVAL_045_F03",
+        "interchangeable_for_this_fact": [
+          "icmr_2020_energy_children_001",
+          "icmr_2020_v2_energy_table_004"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "icmr_2020_energy_children_001": [
+        "EVAL_045_F01",
+        "EVAL_045_F02",
+        "EVAL_045_F03"
+      ],
+      "icmr_2020_v2_energy_table_004": [
+        "EVAL_045_F01",
+        "EVAL_045_F02",
+        "EVAL_045_F03"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "icmr_2020_energy_children_001"
+    ]
+  },
+  "EVAL_046": {
+    "case_id": "EVAL_046",
+    "fact_alternatives": [
+      {
+        "fact_id": "EVAL_046_F01",
+        "interchangeable_for_this_fact": [
+          "icmr_2020_protein_children_001",
+          "icmr_2020_v2_protein_table_003"
+        ]
+      },
+      {
+        "fact_id": "EVAL_046_F02",
+        "interchangeable_for_this_fact": [
+          "icmr_2020_protein_children_001",
+          "icmr_2020_v2_protein_table_003"
+        ]
+      },
+      {
+        "fact_id": "EVAL_046_F03",
+        "interchangeable_for_this_fact": [
+          "icmr_2020_protein_children_001",
+          "icmr_2020_v2_protein_table_003"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "icmr_2020_protein_children_001": [
+        "EVAL_046_F01",
+        "EVAL_046_F02",
+        "EVAL_046_F03"
+      ],
+      "icmr_2020_v2_protein_table_003": [
+        "EVAL_046_F01",
+        "EVAL_046_F02",
+        "EVAL_046_F03"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "icmr_2020_protein_children_001"
+    ]
+  },
+  "EVAL_048": {
+    "case_id": "EVAL_048",
+    "fact_alternatives": [
+      {
+        "fact_id": "EVAL_048_F01",
+        "interchangeable_for_this_fact": [
+          "rag_mid_parental_height_formula_001"
+        ]
+      },
+      {
+        "fact_id": "EVAL_048_F02",
+        "interchangeable_for_this_fact": [
+          "rag_mid_parental_height_formula_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "rag_mid_parental_height_formula_001": [
+        "EVAL_048_F01",
+        "EVAL_048_F02"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "rag_mid_parental_height_formula_001"
+    ]
+  },
+  "V2_NEW_001": {
+    "case_id": "V2_NEW_001",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_001_F01",
+        "interchangeable_for_this_fact": [
+          "RAG_G1_13"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_001_F02",
+        "interchangeable_for_this_fact": [
+          "RAG_G1_13",
+          "RAG_MICRO_1"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "RAG_G1_13": [
+        "V2_NEW_001_F01",
+        "V2_NEW_001_F02"
+      ],
+      "RAG_MICRO_1": [
+        "V2_NEW_001_F02"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "RAG_G1_13"
+    ]
+  },
+  "V2_NEW_002": {
+    "case_id": "V2_NEW_002",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_002_F01",
+        "interchangeable_for_this_fact": [
+          "RAG_FAT_1"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_002_F02",
+        "interchangeable_for_this_fact": [
+          "RAG_FAT_1"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "RAG_FAT_1": [
+        "V2_NEW_002_F01",
+        "V2_NEW_002_F02"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "RAG_FAT_1"
+    ]
+  },
+  "V2_NEW_003": {
+    "case_id": "V2_NEW_003",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_003_F01",
+        "interchangeable_for_this_fact": [
+          "rag_protein_001"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_003_F02",
+        "interchangeable_for_this_fact": [
+          "rag_protein_001"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_003_F03",
+        "interchangeable_for_this_fact": [
+          "rag_protein_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "rag_protein_001": [
+        "V2_NEW_003_F01",
+        "V2_NEW_003_F02",
+        "V2_NEW_003_F03"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "rag_protein_001"
+    ]
+  },
+  "V2_NEW_004": {
+    "case_id": "V2_NEW_004",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_004_F01",
+        "interchangeable_for_this_fact": [
+          "RAG_FOLATE_2"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_004_F02",
+        "interchangeable_for_this_fact": [
+          "RAG_FOLATE_2"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_004_F03",
+        "interchangeable_for_this_fact": [
+          "RAG_FOLATE_2"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "RAG_FOLATE_2": [
+        "V2_NEW_004_F01",
+        "V2_NEW_004_F02",
+        "V2_NEW_004_F03"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "RAG_FOLATE_2"
+    ]
+  },
+  "V2_NEW_005": {
+    "case_id": "V2_NEW_005",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_005_F01",
+        "interchangeable_for_this_fact": [
+          "icmr_2020_v2_fat_001"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_005_F02",
+        "interchangeable_for_this_fact": [
+          "RAG_PUFA_2"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_005_F03",
+        "interchangeable_for_this_fact": [
+          "RAG_PUFA_2"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "icmr_2020_v2_fat_001": [
+        "V2_NEW_005_F01"
+      ],
+      "RAG_PUFA_2": [
+        "V2_NEW_005_F02",
+        "V2_NEW_005_F03"
+      ]
+    },
+    "minimum_complementary_sources": 2,
+    "example_minimum_cover": [
+      "icmr_2020_v2_fat_001",
+      "RAG_PUFA_2"
+    ]
+  },
+  "V2_NEW_006": {
+    "case_id": "V2_NEW_006",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_006_F01",
+        "interchangeable_for_this_fact": [
+          "rag_trace_elements_001"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_006_F02",
+        "interchangeable_for_this_fact": [
+          "rag_trace_elements_001"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_006_F03",
+        "interchangeable_for_this_fact": [
+          "rag_trace_elements_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "rag_trace_elements_001": [
+        "V2_NEW_006_F01",
+        "V2_NEW_006_F02",
+        "V2_NEW_006_F03"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "rag_trace_elements_001"
+    ]
+  },
+  "V2_NEW_007": {
+    "case_id": "V2_NEW_007",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_007_F01",
+        "interchangeable_for_this_fact": [
+          "RAG_PROTEIN_1"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_007_F02",
+        "interchangeable_for_this_fact": [
+          "RAG_PROTEIN_1"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_007_F03",
+        "interchangeable_for_this_fact": [
+          "RAG_GROUP_4",
+          "RAG_G1_8"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_007_F04",
+        "interchangeable_for_this_fact": [
+          "RAG_GUIDE_4"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "RAG_PROTEIN_1": [
+        "V2_NEW_007_F01",
+        "V2_NEW_007_F02"
+      ],
+      "RAG_GROUP_4": [
+        "V2_NEW_007_F03"
+      ],
+      "RAG_G1_8": [
+        "V2_NEW_007_F03"
+      ],
+      "RAG_GUIDE_4": [
+        "V2_NEW_007_F04"
+      ]
+    },
+    "minimum_complementary_sources": 3,
+    "example_minimum_cover": [
+      "RAG_PROTEIN_1",
+      "RAG_GROUP_4",
+      "RAG_GUIDE_4"
+    ]
+  },
+  "V2_NEW_008": {
+    "case_id": "V2_NEW_008",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_008_F01",
+        "interchangeable_for_this_fact": [
+          "RAG_MICRO_2"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_008_F02",
+        "interchangeable_for_this_fact": [
+          "rag_phytochemical_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "RAG_MICRO_2": [
+        "V2_NEW_008_F01"
+      ],
+      "rag_phytochemical_001": [
+        "V2_NEW_008_F02"
+      ]
+    },
+    "minimum_complementary_sources": 2,
+    "example_minimum_cover": [
+      "RAG_MICRO_2",
+      "rag_phytochemical_001"
+    ]
+  },
+  "V2_NEW_009": {
+    "case_id": "V2_NEW_009",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_009_F01",
+        "interchangeable_for_this_fact": [
+          "RAG_VITAMIN_2"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_009_F02",
+        "interchangeable_for_this_fact": [
+          "RAG_VITAMIN_2"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "RAG_VITAMIN_2": [
+        "V2_NEW_009_F01",
+        "V2_NEW_009_F02"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "RAG_VITAMIN_2"
+    ]
+  },
+  "V2_NEW_011": {
+    "case_id": "V2_NEW_011",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_011_F01",
+        "interchangeable_for_this_fact": [
+          "condition_supertaster_001"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_011_F02",
+        "interchangeable_for_this_fact": [
+          "condition_supertaster_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "condition_supertaster_001": [
+        "V2_NEW_011_F01",
+        "V2_NEW_011_F02"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "condition_supertaster_001"
+    ]
+  },
+  "V2_NEW_012": {
+    "case_id": "V2_NEW_012",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_012_F01",
+        "interchangeable_for_this_fact": [
+          "rag_probiotics_001"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_012_F02",
+        "interchangeable_for_this_fact": [
+          "rag_probiotics_002"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_012_F03",
+        "interchangeable_for_this_fact": [
+          "rag_probiotics_002"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "rag_probiotics_001": [
+        "V2_NEW_012_F01"
+      ],
+      "rag_probiotics_002": [
+        "V2_NEW_012_F02",
+        "V2_NEW_012_F03"
+      ]
+    },
+    "minimum_complementary_sources": 2,
+    "example_minimum_cover": [
+      "rag_probiotics_001",
+      "rag_probiotics_002"
+    ]
+  },
+  "V2_NEW_014": {
+    "case_id": "V2_NEW_014",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_014_F01",
+        "interchangeable_for_this_fact": [
+          "food_colostrum_001"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_014_F02",
+        "interchangeable_for_this_fact": [
+          "RAG_BF_3",
+          "food_colostrum_002"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_014_F03",
+        "interchangeable_for_this_fact": [
+          "food_colostrum_002"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "food_colostrum_001": [
+        "V2_NEW_014_F01"
+      ],
+      "RAG_BF_3": [
+        "V2_NEW_014_F02"
+      ],
+      "food_colostrum_002": [
+        "V2_NEW_014_F02",
+        "V2_NEW_014_F03"
+      ]
+    },
+    "minimum_complementary_sources": 2,
+    "example_minimum_cover": [
+      "food_colostrum_001",
+      "food_colostrum_002"
+    ]
+  },
+  "V2_NEW_015": {
+    "case_id": "V2_NEW_015",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_015_F01",
+        "interchangeable_for_this_fact": [
+          "RAG_BF_10",
+          "RAG_FULL_6",
+          "RAG_BF_14"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_015_F02",
+        "interchangeable_for_this_fact": [
+          "RAG_BF_14"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "RAG_BF_10": [
+        "V2_NEW_015_F01"
+      ],
+      "RAG_FULL_6": [
+        "V2_NEW_015_F01"
+      ],
+      "RAG_BF_14": [
+        "V2_NEW_015_F01",
+        "V2_NEW_015_F02"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "RAG_BF_14"
+    ]
+  },
+  "V2_NEW_016": {
+    "case_id": "V2_NEW_016",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_016_F01",
+        "interchangeable_for_this_fact": [
+          "RAG_BF_4",
+          "RAG_BF_21"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "RAG_BF_4": [
+        "V2_NEW_016_F01"
+      ],
+      "RAG_BF_21": [
+        "V2_NEW_016_F01"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "RAG_BF_4"
+    ]
+  },
+  "V2_NEW_017": {
+    "case_id": "V2_NEW_017",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_017_F01",
+        "interchangeable_for_this_fact": [
+          "rag_breastfeeding_attachment_signs_001"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_017_F02",
+        "interchangeable_for_this_fact": [
+          "rag_breastfeeding_attachment_signs_001",
+          "condition_sore_nipple_002"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_017_F03",
+        "interchangeable_for_this_fact": [
+          "rag_breastfeeding_attachment_signs_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "rag_breastfeeding_attachment_signs_001": [
+        "V2_NEW_017_F01",
+        "V2_NEW_017_F02",
+        "V2_NEW_017_F03"
+      ],
+      "condition_sore_nipple_002": [
+        "V2_NEW_017_F02"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "rag_breastfeeding_attachment_signs_001"
+    ]
+  },
+  "V2_NEW_018": {
+    "case_id": "V2_NEW_018",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_018_F01",
+        "interchangeable_for_this_fact": [
+          "RAG_BF_7",
+          "RAG_FULL_8",
+          "RAG_BF_20",
+          "goal_breastfeeding_008"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_018_F02",
+        "interchangeable_for_this_fact": [
+          "goal_breastfeeding_008"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "RAG_BF_7": [
+        "V2_NEW_018_F01"
+      ],
+      "RAG_FULL_8": [
+        "V2_NEW_018_F01"
+      ],
+      "RAG_BF_20": [
+        "V2_NEW_018_F01"
+      ],
+      "goal_breastfeeding_008": [
+        "V2_NEW_018_F01",
+        "V2_NEW_018_F02"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "goal_breastfeeding_008"
+    ]
+  },
+  "V2_NEW_020": {
+    "case_id": "V2_NEW_020",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_020_F01",
+        "interchangeable_for_this_fact": [
+          "RAG_INF_FULL_7"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_020_F02",
+        "interchangeable_for_this_fact": [
+          "RAG_INF_FULL_6"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_020_F03",
+        "interchangeable_for_this_fact": [
+          "RAG_INF_FULL_6"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "RAG_INF_FULL_7": [
+        "V2_NEW_020_F01"
+      ],
+      "RAG_INF_FULL_6": [
+        "V2_NEW_020_F02",
+        "V2_NEW_020_F03"
+      ]
+    },
+    "minimum_complementary_sources": 2,
+    "example_minimum_cover": [
+      "RAG_INF_FULL_7",
+      "RAG_INF_FULL_6"
+    ]
+  },
+  "V2_NEW_021": {
+    "case_id": "V2_NEW_021",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_021_F01",
+        "interchangeable_for_this_fact": [
+          "RAG_ARF_2"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_021_F02",
+        "interchangeable_for_this_fact": [
+          "RAG_ARF_2",
+          "rag_arf_malting_logic_001"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_021_F03",
+        "interchangeable_for_this_fact": [
+          "RAG_ARF_2"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_021_F04",
+        "interchangeable_for_this_fact": [
+          "RAG_ARF_2"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_021_F05",
+        "interchangeable_for_this_fact": [
+          "rag_arf_001",
+          "RAG_ARF_3",
+          "RAG2001",
+          "RAG_INF_FULL_14",
+          "RAG_INF_FULL_15",
+          "rag_arf_malting_logic_001"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_021_F06",
+        "interchangeable_for_this_fact": [
+          "rag_arf_001",
+          "rag_arf_malting_logic_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "RAG_ARF_2": [
+        "V2_NEW_021_F01",
+        "V2_NEW_021_F02",
+        "V2_NEW_021_F03",
+        "V2_NEW_021_F04"
+      ],
+      "rag_arf_malting_logic_001": [
+        "V2_NEW_021_F02",
+        "V2_NEW_021_F05",
+        "V2_NEW_021_F06"
+      ],
+      "rag_arf_001": [
+        "V2_NEW_021_F05",
+        "V2_NEW_021_F06"
+      ],
+      "RAG_ARF_3": [
+        "V2_NEW_021_F05"
+      ],
+      "RAG2001": [
+        "V2_NEW_021_F05"
+      ],
+      "RAG_INF_FULL_14": [
+        "V2_NEW_021_F05"
+      ],
+      "RAG_INF_FULL_15": [
+        "V2_NEW_021_F05"
+      ]
+    },
+    "minimum_complementary_sources": 2,
+    "example_minimum_cover": [
+      "RAG_ARF_2",
+      "rag_arf_malting_logic_001"
+    ]
+  },
+  "V2_NEW_022": {
+    "case_id": "V2_NEW_022",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_022_F01",
+        "interchangeable_for_this_fact": [
+          "RAG_INF_FULL_3"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "RAG_INF_FULL_3": [
+        "V2_NEW_022_F01"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "RAG_INF_FULL_3"
+    ]
+  },
+  "V2_NEW_023": {
+    "case_id": "V2_NEW_023",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_023_F01",
+        "interchangeable_for_this_fact": [
+          "RAG_INF_FULL_4",
+          "RAG_EXTRA_1"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_023_F02",
+        "interchangeable_for_this_fact": [
+          "RAG_INF_FULL_4"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "RAG_INF_FULL_4": [
+        "V2_NEW_023_F01",
+        "V2_NEW_023_F02"
+      ],
+      "RAG_EXTRA_1": [
+        "V2_NEW_023_F01"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "RAG_INF_FULL_4"
+    ]
+  },
+  "V2_NEW_025": {
+    "case_id": "V2_NEW_025",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_025_F01",
+        "interchangeable_for_this_fact": [
+          "food_breastmilk_002"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_025_F02",
+        "interchangeable_for_this_fact": [
+          "food_breastmilk_002"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_025_F03",
+        "interchangeable_for_this_fact": [
+          "food_breastmilk_002"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "food_breastmilk_002": [
+        "V2_NEW_025_F01",
+        "V2_NEW_025_F02",
+        "V2_NEW_025_F03"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "food_breastmilk_002"
+    ]
+  },
+  "V2_NEW_026": {
+    "case_id": "V2_NEW_026",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_026_F01",
+        "interchangeable_for_this_fact": [
+          "rag_sesame_major_allergen_001"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_026_F02",
+        "interchangeable_for_this_fact": [
+          "rag_sesame_major_allergen_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "rag_sesame_major_allergen_001": [
+        "V2_NEW_026_F01",
+        "V2_NEW_026_F02"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "rag_sesame_major_allergen_001"
+    ]
+  },
+  "V2_NEW_027": {
+    "case_id": "V2_NEW_027",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_027_F01",
+        "interchangeable_for_this_fact": [
+          "rag_ige_vs_non_ige_food_allergy_001"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_027_F02",
+        "interchangeable_for_this_fact": [
+          "rag_ige_vs_non_ige_food_allergy_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "rag_ige_vs_non_ige_food_allergy_001": [
+        "V2_NEW_027_F01",
+        "V2_NEW_027_F02"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "rag_ige_vs_non_ige_food_allergy_001"
+    ]
+  },
+  "V2_NEW_028": {
+    "case_id": "V2_NEW_028",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_028_F01",
+        "interchangeable_for_this_fact": [
+          "rag_hidden_milk_protein_sources_001"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_028_F02",
+        "interchangeable_for_this_fact": [
+          "rag_hidden_milk_protein_sources_001"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_028_F03",
+        "interchangeable_for_this_fact": [
+          "rag_hidden_milk_protein_sources_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "rag_hidden_milk_protein_sources_001": [
+        "V2_NEW_028_F01",
+        "V2_NEW_028_F02",
+        "V2_NEW_028_F03"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "rag_hidden_milk_protein_sources_001"
+    ]
+  },
+  "V2_NEW_029": {
+    "case_id": "V2_NEW_029",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_029_F01",
+        "interchangeable_for_this_fact": [
+          "rag_gluten_introduction_window_001"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_029_F02",
+        "interchangeable_for_this_fact": [
+          "rag_gluten_introduction_window_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "rag_gluten_introduction_window_001": [
+        "V2_NEW_029_F01",
+        "V2_NEW_029_F02"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "rag_gluten_introduction_window_001"
+    ]
+  },
+  "V2_NEW_030": {
+    "case_id": "V2_NEW_030",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_030_F01",
+        "interchangeable_for_this_fact": [
+          "rag_iron_001"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_030_F02",
+        "interchangeable_for_this_fact": [
+          "rag_iron_001"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_030_F03",
+        "interchangeable_for_this_fact": [
+          "rag_iron_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "rag_iron_001": [
+        "V2_NEW_030_F01",
+        "V2_NEW_030_F02",
+        "V2_NEW_030_F03"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "rag_iron_001"
+    ]
+  },
+  "V2_NEW_031": {
+    "case_id": "V2_NEW_031",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_031_F01",
+        "interchangeable_for_this_fact": [
+          "rag_hidden_hunger_definition_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "rag_hidden_hunger_definition_001": [
+        "V2_NEW_031_F01"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "rag_hidden_hunger_definition_001"
+    ]
+  },
+  "V2_NEW_032": {
+    "case_id": "V2_NEW_032",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_032_F01",
+        "interchangeable_for_this_fact": [
+          "rag_obesity_screen_time_001"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_032_F02",
+        "interchangeable_for_this_fact": [
+          "rag_obesity_screen_time_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "rag_obesity_screen_time_001": [
+        "V2_NEW_032_F01",
+        "V2_NEW_032_F02"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "rag_obesity_screen_time_001"
+    ]
+  },
+  "V2_NEW_033": {
+    "case_id": "V2_NEW_033",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_033_F01",
+        "interchangeable_for_this_fact": [
+          "rag_malnutrition_classification_004"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_033_F02",
+        "interchangeable_for_this_fact": [
+          "rag_malnutrition_classification_004"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "rag_malnutrition_classification_004": [
+        "V2_NEW_033_F01",
+        "V2_NEW_033_F02"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "rag_malnutrition_classification_004"
+    ]
+  },
+  "V2_NEW_034": {
+    "case_id": "V2_NEW_034",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_034_F01",
+        "interchangeable_for_this_fact": [
+          "fssai_contamination_physical_001"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_034_F02",
+        "interchangeable_for_this_fact": [
+          "fssai_contamination_physical_001"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_034_F03",
+        "interchangeable_for_this_fact": [
+          "fssai_contamination_physical_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "fssai_contamination_physical_001": [
+        "V2_NEW_034_F01",
+        "V2_NEW_034_F02",
+        "V2_NEW_034_F03"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "fssai_contamination_physical_001"
+    ]
+  },
+  "V2_NEW_035": {
+    "case_id": "V2_NEW_035",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_035_F01",
+        "interchangeable_for_this_fact": [
+          "fssai_hygiene_hands_001"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_035_F02",
+        "interchangeable_for_this_fact": [
+          "fssai_hygiene_hands_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "fssai_hygiene_hands_001": [
+        "V2_NEW_035_F01",
+        "V2_NEW_035_F02"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "fssai_hygiene_hands_001"
+    ]
+  },
+  "V2_NEW_036": {
+    "case_id": "V2_NEW_036",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_036_F01",
+        "interchangeable_for_this_fact": [
+          "fssai_utensils_environment_001"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_036_F02",
+        "interchangeable_for_this_fact": [
+          "fssai_utensils_environment_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "fssai_utensils_environment_001": [
+        "V2_NEW_036_F01",
+        "V2_NEW_036_F02"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "fssai_utensils_environment_001"
+    ]
+  },
+  "V2_NEW_037": {
+    "case_id": "V2_NEW_037",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_037_F01",
+        "interchangeable_for_this_fact": [
+          "RAG_INF_FULL_10"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_037_F02",
+        "interchangeable_for_this_fact": [
+          "rag_food_poisoning_6fs_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "RAG_INF_FULL_10": [
+        "V2_NEW_037_F01"
+      ],
+      "rag_food_poisoning_6fs_001": [
+        "V2_NEW_037_F02"
+      ]
+    },
+    "minimum_complementary_sources": 2,
+    "example_minimum_cover": [
+      "RAG_INF_FULL_10",
+      "rag_food_poisoning_6fs_001"
+    ]
+  },
+  "V2_NEW_038": {
+    "case_id": "V2_NEW_038",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_038_F01",
+        "interchangeable_for_this_fact": [
+          "RAG_COOK_1",
+          "RAG2002"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "RAG_COOK_1": [
+        "V2_NEW_038_F01"
+      ],
+      "RAG2002": [
+        "V2_NEW_038_F01"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "RAG_COOK_1"
+    ]
+  },
+  "V2_NEW_039": {
+    "case_id": "V2_NEW_039",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_039_F01",
+        "interchangeable_for_this_fact": [
+          "RAG_COOK_2",
+          "RAG2003"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_039_F02",
+        "interchangeable_for_this_fact": [
+          "RAG_COOK_2",
+          "RAG2003"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "RAG_COOK_2": [
+        "V2_NEW_039_F01",
+        "V2_NEW_039_F02"
+      ],
+      "RAG2003": [
+        "V2_NEW_039_F01",
+        "V2_NEW_039_F02"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "RAG_COOK_2"
+    ]
+  },
+  "V2_NEW_040": {
+    "case_id": "V2_NEW_040",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_040_F01",
+        "interchangeable_for_this_fact": [
+          "fssai_contamination_chemical_001"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_040_F02",
+        "interchangeable_for_this_fact": [
+          "rag_fast_food_antinutrients_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "fssai_contamination_chemical_001": [
+        "V2_NEW_040_F01"
+      ],
+      "rag_fast_food_antinutrients_001": [
+        "V2_NEW_040_F02"
+      ]
+    },
+    "minimum_complementary_sources": 2,
+    "example_minimum_cover": [
+      "fssai_contamination_chemical_001",
+      "rag_fast_food_antinutrients_001"
+    ]
+  },
+  "V2_NEW_041": {
+    "case_id": "V2_NEW_041",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_041_F01",
+        "interchangeable_for_this_fact": [
+          "icmr_2020_general_001",
+          "icmr_2020_v2_general_002"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_041_F02",
+        "interchangeable_for_this_fact": [
+          "icmr_2020_general_001",
+          "icmr_2020_v2_general_002"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "icmr_2020_general_001": [
+        "V2_NEW_041_F01",
+        "V2_NEW_041_F02"
+      ],
+      "icmr_2020_v2_general_002": [
+        "V2_NEW_041_F01",
+        "V2_NEW_041_F02"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "icmr_2020_general_001"
+    ]
+  },
+  "V2_NEW_043": {
+    "case_id": "V2_NEW_043",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_043_F01",
+        "interchangeable_for_this_fact": [
+          "rag_growth_chart_001"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_043_F02",
+        "interchangeable_for_this_fact": [
+          "rag_growth_chart_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "rag_growth_chart_001": [
+        "V2_NEW_043_F01",
+        "V2_NEW_043_F02"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "rag_growth_chart_001"
+    ]
+  },
+  "V2_NEW_044": {
+    "case_id": "V2_NEW_044",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_044_F01",
+        "interchangeable_for_this_fact": [
+          "rag_corrected_chronological_age_logic_001"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_044_F02",
+        "interchangeable_for_this_fact": [
+          "rag_corrected_chronological_age_logic_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "rag_corrected_chronological_age_logic_001": [
+        "V2_NEW_044_F01",
+        "V2_NEW_044_F02"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "rag_corrected_chronological_age_logic_001"
+    ]
+  },
+  "V2_NEW_045": {
+    "case_id": "V2_NEW_045",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_045_F01",
+        "interchangeable_for_this_fact": [
+          "rag_who_mgrs_001"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_045_F02",
+        "interchangeable_for_this_fact": [
+          "rag_who_mgrs_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "rag_who_mgrs_001": [
+        "V2_NEW_045_F01",
+        "V2_NEW_045_F02"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "rag_who_mgrs_001"
+    ]
+  },
+  "V2_NEW_052": {
+    "case_id": "V2_NEW_052",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_052_F01",
+        "interchangeable_for_this_fact": [
+          "RAG_PREG_6"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_052_F02",
+        "interchangeable_for_this_fact": [
+          "RAG_PREG_6"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "RAG_PREG_6": [
+        "V2_NEW_052_F01",
+        "V2_NEW_052_F02"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "RAG_PREG_6"
+    ]
+  },
+  "V2_NEW_053": {
+    "case_id": "V2_NEW_053",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_053_F01",
+        "interchangeable_for_this_fact": [
+          "RAG_INTRO_4",
+          "RAG_G1_4"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_053_F02",
+        "interchangeable_for_this_fact": [
+          "RAG_GUIDELINE_2",
+          "RAG_SCENARIO_4",
+          "RAG_SCENARIO_5"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "RAG_INTRO_4": [
+        "V2_NEW_053_F01"
+      ],
+      "RAG_G1_4": [
+        "V2_NEW_053_F01"
+      ],
+      "RAG_GUIDELINE_2": [
+        "V2_NEW_053_F02"
+      ],
+      "RAG_SCENARIO_4": [
+        "V2_NEW_053_F02"
+      ],
+      "RAG_SCENARIO_5": [
+        "V2_NEW_053_F02"
+      ]
+    },
+    "minimum_complementary_sources": 2,
+    "example_minimum_cover": [
+      "RAG_INTRO_4",
+      "RAG_GUIDELINE_2"
+    ]
+  },
+  "V2_NEW_054": {
+    "case_id": "V2_NEW_054",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_054_F01",
+        "interchangeable_for_this_fact": [
+          "rag_swelling_001"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_054_F02",
+        "interchangeable_for_this_fact": [
+          "rag_swelling_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "rag_swelling_001": [
+        "V2_NEW_054_F01",
+        "V2_NEW_054_F02"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "rag_swelling_001"
+    ]
+  },
+  "V2_NEW_055": {
+    "case_id": "V2_NEW_055",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_055_F01",
+        "interchangeable_for_this_fact": [
+          "RAG_INF_8"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "RAG_INF_8": [
+        "V2_NEW_055_F01"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "RAG_INF_8"
+    ]
+  },
+  "V2_NEW_056": {
+    "case_id": "V2_NEW_056",
+    "fact_alternatives": [
+      {
+        "fact_id": "V2_NEW_056_F01",
+        "interchangeable_for_this_fact": [
+          "rag_antinutrients_001"
+        ]
+      },
+      {
+        "fact_id": "V2_NEW_056_F02",
+        "interchangeable_for_this_fact": [
+          "rag_antinutrients_001"
+        ]
+      }
+    ],
+    "facts_by_source": {
+      "rag_antinutrients_001": [
+        "V2_NEW_056_F01",
+        "V2_NEW_056_F02"
+      ]
+    },
+    "minimum_complementary_sources": 1,
+    "example_minimum_cover": [
+      "rag_antinutrients_001"
+    ]
+  }
+}

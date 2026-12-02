@@ -1,0 +1,423 @@
+{
+  "version": "2.0-candidate.2",
+  "status": "proposed_for_user_inspection",
+  "final_user_approval": "pending",
+  "parent_version": "2.0-candidate.1",
+  "parent_release_sha256": {
+    "dataset_construction_report.md": "36b665da590ebb87e6c6ea5a688f26782c395f9bde725a25099396b7883e85b5",
+    "dataset_manifest.json": "a317a58caa6849fed9d0edd1d89f3e9f2358162ab288967abaa2c9a209defa4d",
+    "dataset_validation_report.md": "86535fc6b2e1cf7d7bd31931e3691ee0a3c122d65fd7d0c6eec8d701109617e1",
+    "evidence_equivalence_groups.json": "405893505a6d52827bb8fc235cc8bc7b80398a06af66016003a573c39e287c98",
+    "excluded_and_pending_cases.json": "87a8c818da33f2852d52e5454dd90f0fdb85400137eef5ae35f5f1786d0df06c",
+    "exposure_and_overlap_report.md": "9f7a0bfd6c13f388da05ba7f2f4b47fd259875ae87e40d22c8b0172c8c397ae1",
+    "golden_dataset_v2.csv": "223103d33154558ce07c8f71a13811b0251c56fb08f85386871ca5b58dacdd8d",
+    "golden_dataset_v2.json": "3bd1a7f2e636fb6c03a7426f4401dd3b8e5b2d3072ce5ad176b66d9bc51978d2",
+    "historical_case_review.csv": "ab5dc51f54d5ed05c7e4e7048692c5e6f9324ab2130abee88763b2da4c4aa65f",
+    "new_candidate_selection.csv": "920a1664a7bd7b0647257d9c9827e6afa5f48cf5e2cbe5d5b5d72be572468363",
+    "source_annotation_ledger.jsonl": "a6afd5872fdac4ec392e1a83f99ca0a37696f075f6b4c76ed523ea8831f8cf29"
+  },
+  "review_attachment_sha256": "0c66347a87f4b0110b728bb7a01292d923f95325854db8e2ddcd987b8dbe7b70",
+  "corpus_revision": "a56c4197ceb192eddb8bbc37e2cd0611c34103c2",
+  "frozen_artifacts": {
+    "data/rag/rag_data.json": {
+      "git_blob": "adb0ddc0f637bb45c754ddfc4b7c9b0df8bfca80",
+      "sha256": "63ea61232a2d940eb2365cbc9e3112869b5f64ce167dda40fe5b0e1d9bd0c92b"
+    },
+    "data/rag/metadata.pkl": {
+      "git_blob": "c16a79cf5ec142127ea4095547c39fff7c58cebb",
+      "sha256": "6bfab2f46e0e92955efd9344d68c425225d33370fda1c3e321c86b7a4d5cda28"
+    },
+    "data/rag/faiss.index": {
+      "git_blob": "446fca4b002be057384182113685acc053f1f727",
+      "sha256": "4bcf25811550c2ee2adb5beebe8ac0f446f3576cf93d710d388ed846cf028186"
+    },
+    "data/rag/dataset_hash.txt": {
+      "git_blob": "452c045923825b0d39571cf735ce18c747412ade",
+      "sha256": "7d51e4b3728850fcb04de91102ab3b97cbb149f708fc676f345350283cb601d2"
+    },
+    "docs/evaluation/phase2c_gold_annotations.json": {
+      "git_blob": "15ea1d1b0c0b703f803dabf6a454e8fa0adc6935",
+      "sha256": "fdc322856f229f7c6fde9e3f3fcc11e7cf9e718346223446227ac59678d30ac9"
+    }
+  },
+  "historical_dataset_hash": "1ffd4b30f0900b8addd2f54b174ec72ed6b4d59a8df6605ea63bd8658050f8fc",
+  "corpus_shape": {
+    "sources": 558,
+    "parents": 558,
+    "children": 781,
+    "dimensions": 384,
+    "embedding_model": "BAAI/bge-small-en-v1.5"
+  },
+  "index_config": {
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "parent_chunk_size": 600,
+    "child_chunk_size": 150,
+    "child_overlap": 30
+  },
+  "input_case_dispositions": {
+    "RETAIN": 34,
+    "QUALIFIED_REVIEW_REQUIRED": 14,
+    "RETAIN_WITH_CORRECTION": 12,
+    "AUTHORITATIVE_SOURCE_CHECKED": 19,
+    "REPLACE": 1
+  },
+  "input_distributions_by_disposition": {
+    "RETAIN": {
+      "cases": 34,
+      "gold_facts": 80,
+      "facts_previously_flagged": 0,
+      "category": {
+        "General Nutrition & Nutrients": 13,
+        "Age-Specific Feeding": 7,
+        "Food Safety & Suitability": 9,
+        "Allergies & Intolerances": 1,
+        "Growth, Development & Reference Data": 4
+      },
+      "question_type": {
+        "direct_factual": 14,
+        "explanatory": 11,
+        "comparison_distinction": 4,
+        "multi_source_synthesis": 2,
+        "numerical_reference_table": 3
+      }
+    },
+    "QUALIFIED_REVIEW_REQUIRED": {
+      "cases": 14,
+      "gold_facts": 38,
+      "facts_previously_flagged": 32,
+      "category": {
+        "General Nutrition & Nutrients": 1,
+        "Age-Specific Feeding": 2,
+        "Pediatric Conditions": 4,
+        "Allergies & Intolerances": 4,
+        "Growth, Development & Reference Data": 2,
+        "Food Safety & Suitability": 1
+      },
+      "question_type": {
+        "numerical_reference_table": 3,
+        "age_dependent": 2,
+        "explanatory": 3,
+        "multi_source_synthesis": 1,
+        "condition_dependent": 4,
+        "comparison_distinction": 1
+      }
+    },
+    "RETAIN_WITH_CORRECTION": {
+      "cases": 12,
+      "gold_facts": 34,
+      "facts_previously_flagged": 0,
+      "category": {
+        "General Nutrition & Nutrients": 6,
+        "Age-Specific Feeding": 3,
+        "Allergies & Intolerances": 2,
+        "Pediatric Conditions": 1
+      },
+      "question_type": {
+        "explanatory": 4,
+        "direct_factual": 2,
+        "numerical_reference_table": 1,
+        "comparison_distinction": 1,
+        "multi_source_synthesis": 4
+      }
+    },
+    "AUTHORITATIVE_SOURCE_CHECKED": {
+      "cases": 19,
+      "gold_facts": 56,
+      "facts_previously_flagged": 56,
+      "category": {
+        "Age-Specific Feeding": 8,
+        "Pediatric Conditions": 5,
+        "Food Safety & Suitability": 3,
+        "Growth, Development & Reference Data": 3
+      },
+      "question_type": {
+        "age_dependent": 9,
+        "condition_dependent": 4,
+        "direct_factual": 2,
+        "numerical_reference_table": 2,
+        "comparison_distinction": 1,
+        "explanatory": 1
+      }
+    },
+    "REPLACE": {
+      "cases": 1,
+      "gold_facts": 3,
+      "facts_previously_flagged": 0,
+      "category": {
+        "General Nutrition & Nutrients": 1
+      },
+      "question_type": {
+        "multi_source_synthesis": 1
+      }
+    }
+  },
+  "counts_by_subset": {
+    "catalog": {
+      "cases": 79,
+      "corrected": 42,
+      "unchanged": 37,
+      "historical": 35,
+      "new": 44,
+      "historical_30": 22,
+      "category": {
+        "General Nutrition & Nutrients": 20,
+        "Age-Specific Feeding": 20,
+        "Allergies & Intolerances": 7,
+        "Pediatric Conditions": 10,
+        "Food Safety & Suitability": 13,
+        "Growth, Development & Reference Data": 9
+      },
+      "question_type": {
+        "direct_factual": 20,
+        "numerical_reference_table": 5,
+        "explanatory": 19,
+        "comparison_distinction": 8,
+        "age_dependent": 12,
+        "multi_source_synthesis": 7,
+        "condition_dependent": 8
+      },
+      "annotation_complexity": {
+        "hard": 17,
+        "easy": 20,
+        "moderate": 42
+      },
+      "exposure": {
+        "historical_regression": 35,
+        "new_holdout_candidate": 31,
+        "new_development_exposed": 13
+      },
+      "gold_facts": 214,
+      "facts_on_hold": 102,
+      "distinct_direct_sources": 139,
+      "relevant_source_count": {
+        "3": 5,
+        "1": 46,
+        "4": 3,
+        "6": 2,
+        "2": 19,
+        "11": 1,
+        "5": 2,
+        "8": 1
+      },
+      "minimum_source_cover": {
+        "2": 14,
+        "3": 2,
+        "1": 62,
+        "4": 1
+      }
+    },
+    "retrieval": {
+      "cases": 68,
+      "corrected": 34,
+      "unchanged": 34,
+      "historical": 29,
+      "new": 39,
+      "historical_30": 20,
+      "category": {
+        "General Nutrition & Nutrients": 19,
+        "Age-Specific Feeding": 18,
+        "Allergies & Intolerances": 6,
+        "Pediatric Conditions": 8,
+        "Food Safety & Suitability": 11,
+        "Growth, Development & Reference Data": 6
+      },
+      "question_type": {
+        "direct_factual": 19,
+        "explanatory": 16,
+        "comparison_distinction": 8,
+        "age_dependent": 10,
+        "multi_source_synthesis": 7,
+        "condition_dependent": 6,
+        "numerical_reference_table": 2
+      },
+      "annotation_complexity": {
+        "hard": 15,
+        "easy": 17,
+        "moderate": 36
+      },
+      "exposure": {
+        "historical_regression": 29,
+        "new_holdout_candidate": 27,
+        "new_development_exposed": 12
+      },
+      "gold_facts": 187,
+      "facts_on_hold": 75,
+      "distinct_direct_sources": 122,
+      "relevant_source_count": {
+        "3": 4,
+        "1": 40,
+        "4": 3,
+        "6": 2,
+        "2": 15,
+        "11": 1,
+        "5": 2,
+        "8": 1
+      },
+      "minimum_source_cover": {
+        "2": 13,
+        "1": 53,
+        "3": 1,
+        "4": 1
+      }
+    },
+    "generation": {
+      "cases": 44,
+      "corrected": 19,
+      "unchanged": 25,
+      "historical": 15,
+      "new": 29,
+      "historical_30": 9,
+      "category": {
+        "General Nutrition & Nutrients": 19,
+        "Age-Specific Feeding": 10,
+        "Allergies & Intolerances": 2,
+        "Food Safety & Suitability": 9,
+        "Growth, Development & Reference Data": 4
+      },
+      "question_type": {
+        "direct_factual": 16,
+        "explanatory": 14,
+        "comparison_distinction": 6,
+        "multi_source_synthesis": 6,
+        "numerical_reference_table": 1,
+        "age_dependent": 1
+      },
+      "annotation_complexity": {
+        "hard": 11,
+        "easy": 15,
+        "moderate": 18
+      },
+      "exposure": {
+        "historical_regression": 15,
+        "new_holdout_candidate": 20,
+        "new_development_exposed": 9
+      },
+      "gold_facts": 112,
+      "facts_on_hold": 0,
+      "distinct_direct_sources": 84,
+      "relevant_source_count": {
+        "3": 4,
+        "1": 25,
+        "4": 1,
+        "6": 1,
+        "2": 10,
+        "5": 2,
+        "8": 1
+      },
+      "minimum_source_cover": {
+        "2": 10,
+        "1": 33,
+        "4": 1
+      }
+    }
+  },
+  "case_reconciliation": {
+    "accepted": 58,
+    "modified": 18,
+    "rejected": 4
+  },
+  "specific_recommendations": {
+    "rejected": 23,
+    "accepted": 34,
+    "modified": 25
+  },
+  "public_source_checks": {
+    "reported_cases": 19,
+    "additional_cases": 4,
+    "reported_agreement": {
+      "aligned": 10,
+      "partial": 7,
+      "discrepancy": 1,
+      "approximate": 1
+    },
+    "qualified_approvals": 0
+  },
+  "clinical_pending": 35,
+  "technical_diagnostics": 11,
+  "retired": 1,
+  "replacements": 0,
+  "case_schema": {
+    "required_fields": [
+      "id",
+      "original_case_id",
+      "original_annotation_version",
+      "question",
+      "category",
+      "subcategory",
+      "age_group",
+      "age_bounds_months",
+      "question_type",
+      "difficulty",
+      "source_scope",
+      "retrieval_eligible",
+      "reference_answer",
+      "gold_facts",
+      "relevant_chunk_ids",
+      "supporting_source_ids",
+      "examined_inappropriate_source_ids",
+      "relevant_equivalence_groups",
+      "complementary_evidence",
+      "source_provenance",
+      "information_need_family",
+      "dataset_origin",
+      "exposure_status",
+      "exposure_evidence",
+      "historical_30",
+      "qlora_overlap_status",
+      "annotation_status",
+      "clinical_review_status",
+      "annotation_notes",
+      "clinical_hold_reason",
+      "experimental_approval",
+      "partition",
+      "original_profile",
+      "inventory_ids",
+      "annotation_authorship",
+      "textual_support_status",
+      "eligible_for_experiment_now",
+      "split_family",
+      "annotation_complexity",
+      "empirical_retrieval_difficulty",
+      "retrieval_annotation_status",
+      "retrieval_release_recommendation",
+      "generation_reference_status",
+      "generation_release_recommendation",
+      "final_user_approval",
+      "reported_antigravity_disposition",
+      "candidate1_annotation_notes",
+      "candidate2_review_reason",
+      "retrieval_release_basis",
+      "generation_release_basis",
+      "qualified_reviewer_signoff",
+      "candidate2_content_change"
+    ],
+    "source_id_semantics": "relevant_chunk_ids uses canonical data/rag/rag_data.json IDs.",
+    "retrieval_release_values": [
+      "propose_primary",
+      "diagnostic_only"
+    ],
+    "generation_release_values": [
+      "propose_technical_generation",
+      "hold"
+    ],
+    "csv_encoding": "UTF-8 BOM. Nested values and non-string scalars use JSON.",
+    "empirical_retrieval_difficulty": null
+  },
+  "checksums_sha256": {
+    "annotation_correction_ledger.csv": "67d5358160090fe65c4e840bb5c73502334dc2013a2b293f69769e637044748a",
+    "candidate2_release_report.md": "b5dbebb757ed3bfbf5e92a7afe1da31826296608dbf9880633ad840dcd14b839",
+    "clinical_review_pending.json": "6b2f21e8a4e32c6dbec9bb851edaf4b9edc40cec861eba3d535e5101f8242b9f",
+    "dataset_validation_report.md": "e3c91a34c8df314d839eefb4168ebf4016b58b7d2097510279d197bdf7194abe",
+    "evidence_equivalence_groups.json": "67de9013bd9aa07d968c8c08f09dabe62c9520548957fa6cdc72dcfeae81bb3d",
+    "excluded_and_retired_cases.json": "464762dd0fb3d2faf827377b8963a130af2cb7b0607db006504a4c8f69d57870",
+    "exposure_and_overlap_report.md": "72cb681387892f20a0b1ce75331a32bab9ab87a99d572a850c7de4e0c9fc4078",
+    "generation_benchmark_candidate.json": "6a78a71a2b987169277f4fd773f4fc02006b71ff5855fd6ad52cd2c68b141db9",
+    "golden_dataset_v2_candidate2.csv": "15303cff076a276699f985e2020c06c5a5383c1aa8b3eec14868a4d6cfd615c9",
+    "golden_dataset_v2_candidate2.json": "353ad4254f1f776a1aaab7fc338537154944ba828e7e610c1f11ae16584a3ad5",
+    "guideline_verification_register.csv": "ef45ec9d5fb82b29acd4b04abe2a288232f75d680840c6b6ffb45688e5607ad6",
+    "retrieval_benchmark_candidate.json": "5d83a5914814748e4a90f389ca9e6df333f86a33dc48101648f6fe28261ff53f",
+    "retrieval_qrels.json": "6d5a3119aa060c23cc2ecaaf8bd456b993f3efa3f5c3eaba435985238598ff99",
+    "source_annotation_ledger.jsonl": "cbb473cbe006fcfb02bbb5eefc2125f7424070bb0d75c319ffe8609998449e74"
+  },
+  "checksum_scope": "All 14 sibling artifacts. Manifest self-hash excluded."
+}

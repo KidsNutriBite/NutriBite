@@ -1,0 +1,261 @@
+{
+  "release": "2.0-retrieval-frozen.1",
+  "status": "frozen",
+  "freeze_date": "2026-12-02",
+  "timezone": "Asia/Calcutta",
+  "approval_scope": "User-approved for deterministic comparative technical retrieval evaluation only.",
+  "clinical_reference_approval": "none",
+  "generation_subset_freeze": "pending; outside this release",
+  "qlora_overlap_status": "pending for all cases",
+  "source_record_metadata": "Case-level approval, eligibility and recommendation fields are preserved verbatim from candidate.2 for traceability. This release-level approval governs technical retrieval only. Generation remains pending approval and clinical references have no qualified sign-off.",
+  "source_version": "2.0-candidate.2",
+  "source_manifest": "../candidate_2/dataset_manifest.json",
+  "source_manifest_sha256": "18973d42164142ee31f6374bf6ec2bbe526041a125cf8af12175578373dcfcf2",
+  "verified_candidate2_siblings_sha256": {
+    "annotation_correction_ledger.csv": "67d5358160090fe65c4e840bb5c73502334dc2013a2b293f69769e637044748a",
+    "candidate2_release_report.md": "b5dbebb757ed3bfbf5e92a7afe1da31826296608dbf9880633ad840dcd14b839",
+    "clinical_review_pending.json": "6b2f21e8a4e32c6dbec9bb851edaf4b9edc40cec861eba3d535e5101f8242b9f",
+    "dataset_validation_report.md": "e3c91a34c8df314d839eefb4168ebf4016b58b7d2097510279d197bdf7194abe",
+    "evidence_equivalence_groups.json": "67de9013bd9aa07d968c8c08f09dabe62c9520548957fa6cdc72dcfeae81bb3d",
+    "excluded_and_retired_cases.json": "464762dd0fb3d2faf827377b8963a130af2cb7b0607db006504a4c8f69d57870",
+    "exposure_and_overlap_report.md": "72cb681387892f20a0b1ce75331a32bab9ab87a99d572a850c7de4e0c9fc4078",
+    "generation_benchmark_candidate.json": "6a78a71a2b987169277f4fd773f4fc02006b71ff5855fd6ad52cd2c68b141db9",
+    "golden_dataset_v2_candidate2.csv": "15303cff076a276699f985e2020c06c5a5383c1aa8b3eec14868a4d6cfd615c9",
+    "golden_dataset_v2_candidate2.json": "353ad4254f1f776a1aaab7fc338537154944ba828e7e610c1f11ae16584a3ad5",
+    "guideline_verification_register.csv": "ef45ec9d5fb82b29acd4b04abe2a288232f75d680840c6b6ffb45688e5607ad6",
+    "retrieval_benchmark_candidate.json": "5d83a5914814748e4a90f389ca9e6df333f86a33dc48101648f6fe28261ff53f",
+    "retrieval_qrels.json": "6d5a3119aa060c23cc2ecaaf8bd456b993f3efa3f5c3eaba435985238598ff99",
+    "source_annotation_ledger.jsonl": "cbb473cbe006fcfb02bbb5eefc2125f7424070bb0d75c319ffe8609998449e74"
+  },
+  "corpus_revision": "a56c4197ceb192eddb8bbc37e2cd0611c34103c2",
+  "verified_git_artifacts": {
+    "data/rag/rag_data.json": {
+      "git_blob": "adb0ddc0f637bb45c754ddfc4b7c9b0df8bfca80",
+      "sha256": "63ea61232a2d940eb2365cbc9e3112869b5f64ce167dda40fe5b0e1d9bd0c92b"
+    },
+    "data/rag/metadata.pkl": {
+      "git_blob": "c16a79cf5ec142127ea4095547c39fff7c58cebb",
+      "sha256": "6bfab2f46e0e92955efd9344d68c425225d33370fda1c3e321c86b7a4d5cda28"
+    },
+    "data/rag/faiss.index": {
+      "git_blob": "446fca4b002be057384182113685acc053f1f727",
+      "sha256": "4bcf25811550c2ee2adb5beebe8ac0f446f3576cf93d710d388ed846cf028186"
+    },
+    "data/rag/dataset_hash.txt": {
+      "git_blob": "452c045923825b0d39571cf735ce18c747412ade",
+      "sha256": "7d51e4b3728850fcb04de91102ab3b97cbb149f708fc676f345350283cb601d2"
+    },
+    "docs/evaluation/phase2c_gold_annotations.json": {
+      "git_blob": "15ea1d1b0c0b703f803dabf6a454e8fa0adc6935",
+      "sha256": "fdc322856f229f7c6fde9e3f3fcc11e7cf9e718346223446227ac59678d30ac9"
+    }
+  },
+  "historical_dataset_hash": "1ffd4b30f0900b8addd2f54b174ec72ed6b4d59a8df6605ea63bd8658050f8fc",
+  "corpus_shape": {
+    "sources": 558,
+    "parents": 558,
+    "children": 781,
+    "dimensions": 384,
+    "embedding_model": "BAAI/bge-small-en-v1.5"
+  },
+  "index_config": {
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "parent_chunk_size": 600,
+    "child_chunk_size": 150,
+    "child_overlap": 30
+  },
+  "counts": {
+    "active_candidate_catalog": 79,
+    "frozen_technical_retrieval": 68,
+    "unfrozen_generation_candidates": 44,
+    "diagnostic_only": 11,
+    "retired": 1,
+    "clinical_review_pending_in_retrieval": 24,
+    "distinct_relevant_canonical_sources": 122,
+    "canonical_query_source_judgments": 135
+  },
+  "ordered_frozen_case_ids": [
+    "EVAL_001",
+    "EVAL_003",
+    "EVAL_004",
+    "EVAL_005",
+    "EVAL_006",
+    "EVAL_007",
+    "EVAL_008",
+    "EVAL_009",
+    "EVAL_010",
+    "EVAL_011",
+    "EVAL_012",
+    "EVAL_013",
+    "EVAL_015",
+    "EVAL_016",
+    "EVAL_017",
+    "EVAL_027",
+    "EVAL_028",
+    "EVAL_029",
+    "EVAL_030",
+    "EVAL_031",
+    "EVAL_035",
+    "EVAL_037",
+    "EVAL_038",
+    "EVAL_039",
+    "EVAL_040",
+    "EVAL_041",
+    "EVAL_042",
+    "EVAL_043",
+    "EVAL_048",
+    "V2_NEW_001",
+    "V2_NEW_002",
+    "V2_NEW_003",
+    "V2_NEW_004",
+    "V2_NEW_005",
+    "V2_NEW_006",
+    "V2_NEW_007",
+    "V2_NEW_008",
+    "V2_NEW_009",
+    "V2_NEW_011",
+    "V2_NEW_014",
+    "V2_NEW_015",
+    "V2_NEW_016",
+    "V2_NEW_017",
+    "V2_NEW_018",
+    "V2_NEW_020",
+    "V2_NEW_021",
+    "V2_NEW_022",
+    "V2_NEW_023",
+    "V2_NEW_025",
+    "V2_NEW_026",
+    "V2_NEW_027",
+    "V2_NEW_028",
+    "V2_NEW_030",
+    "V2_NEW_031",
+    "V2_NEW_033",
+    "V2_NEW_034",
+    "V2_NEW_035",
+    "V2_NEW_036",
+    "V2_NEW_037",
+    "V2_NEW_039",
+    "V2_NEW_041",
+    "V2_NEW_044",
+    "V2_NEW_045",
+    "V2_NEW_052",
+    "V2_NEW_053",
+    "V2_NEW_054",
+    "V2_NEW_055",
+    "V2_NEW_056"
+  ],
+  "diagnostic_only_ids": [
+    "EVAL_002",
+    "EVAL_014",
+    "EVAL_018",
+    "EVAL_033",
+    "EVAL_045",
+    "EVAL_046",
+    "V2_NEW_029",
+    "V2_NEW_032",
+    "V2_NEW_038",
+    "V2_NEW_040",
+    "V2_NEW_043"
+  ],
+  "retired_ids": [
+    "V2_NEW_012"
+  ],
+  "pending_clinical_review_ids_within_retrieval": [
+    "EVAL_010",
+    "EVAL_011",
+    "EVAL_012",
+    "EVAL_013",
+    "EVAL_015",
+    "EVAL_028",
+    "EVAL_029",
+    "EVAL_030",
+    "EVAL_031",
+    "EVAL_035",
+    "EVAL_037",
+    "EVAL_038",
+    "EVAL_039",
+    "EVAL_048",
+    "V2_NEW_017",
+    "V2_NEW_018",
+    "V2_NEW_023",
+    "V2_NEW_027",
+    "V2_NEW_028",
+    "V2_NEW_030",
+    "V2_NEW_031",
+    "V2_NEW_033",
+    "V2_NEW_044",
+    "V2_NEW_055"
+  ],
+  "distributions": {
+    "category": {
+      "Age-Specific Feeding": 18,
+      "Allergies & Intolerances": 6,
+      "Food Safety & Suitability": 11,
+      "General Nutrition & Nutrients": 19,
+      "Growth, Development & Reference Data": 6,
+      "Pediatric Conditions": 8
+    },
+    "question_type": {
+      "age_dependent": 10,
+      "comparison_distinction": 8,
+      "condition_dependent": 6,
+      "direct_factual": 19,
+      "explanatory": 16,
+      "multi_source_synthesis": 7,
+      "numerical_reference_table": 2
+    },
+    "annotation_complexity": {
+      "easy": 17,
+      "hard": 15,
+      "moderate": 36
+    },
+    "exposure_status": {
+      "historical_regression": 29,
+      "new_development_exposed": 12,
+      "new_holdout_candidate": 27
+    },
+    "relevant_source_count": {
+      "1": 40,
+      "2": 15,
+      "3": 4,
+      "4": 3,
+      "5": 2,
+      "6": 2,
+      "8": 1,
+      "11": 1
+    }
+  },
+  "intended_evaluation": {
+    "configurations": [
+      "Dense BGE + FAISS",
+      "BM25 lexical retrieval",
+      "Hybrid retrieval without reranking",
+      "Hybrid retrieval with cross-encoder reranking"
+    ],
+    "candidate_depth": 30,
+    "final_canonical_ranking_depth": 10,
+    "top5": "First five entries of the same fixed top-10 canonical ranking.",
+    "semantic_cache": "disabled for all configurations",
+    "mapping": "Use the ranked child?s frozen metadata source_id, checked against its parent. Keep the first occurrence of each canonical source in rank order before applying the cutoffs. Record short rankings explicitly.",
+    "metrics": [
+      "Recall@5",
+      "Recall@10",
+      "MRR@5",
+      "MRR@10",
+      "MAP@5"
+    ],
+    "recall_normalization": "Unique relevant canonical IDs in the prefix divided by the full number of gold canonical IDs.",
+    "historical_ap5_normalization": "Sum precision at relevant ranks in the first five over the full number of gold canonical IDs. MAP@5 averages the resulting per-query AP@5.",
+    "mrr": "Average reciprocal of the first relevant rank in the specified prefix, with zero for a valid prefix containing no hit.",
+    "equivalence": "Per-fact alternatives and complementary evidence remain in each case for optional diagnostics; primary scoring uses canonical source IDs."
+  },
+  "checksums_sha256": {
+    "retrieval_benchmark_frozen.json": "a3f328ff7d451e56fc62dd1009e58e027c87d1f18fd08dfa734bd4c70a3cdc6d",
+    "retrieval_qrels_frozen.json": "6d5a3119aa060c23cc2ecaaf8bd456b993f3efa3f5c3eaba435985238598ff99",
+    "retrieval_benchmark_frozen.csv": "a575dc2b2e5c8dbbf3921e11eebc743b0f5da06a1fdefc40abf4f3c150a645cc",
+    "retrieval_freeze_report.md": "ed73538c3525442fd722b4cb16ffe9cd0f08806a5552f53decfb0e90a4faf2e3"
+  },
+  "checksum_scope": "Four sibling files. SHA-256 of this manifest is supplied in the delivery report to avoid a self-reference.",
+  "preservation": "Read-only files; use a new release directory for any revision.",
+  "integrity_discrepancies": []
+}

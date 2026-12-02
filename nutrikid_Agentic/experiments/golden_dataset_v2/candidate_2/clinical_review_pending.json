@@ -1,0 +1,888 @@
+{
+  "version": "2.0-candidate.2",
+  "cases": [
+    {
+      "case_id": "EVAL_002",
+      "clinical_reason": "Pediatric age band for the general macronutrient shares is unestablished.",
+      "technical_retrieval": "diagnostic_only",
+      "generation": "hold",
+      "reference_answer": "The general guide gives 50–60% of energy from carbohydrates, 10–15% from protein and 20–30% from fat.",
+      "corpus_ids": [
+        "RAG_MACRO_1",
+        "RAG_MACRO_2",
+        "RAG_MACRO_3"
+      ],
+      "reported_review": "Age 24–120m AMDR unconfirmed in corpus (<2y higher fat). De-meta Q slightly if retained post-review.",
+      "public_check": null,
+      "qualified_signoff": null
+    },
+    {
+      "case_id": "EVAL_010",
+      "clinical_reason": "Public evidence supports the scoped claim; the previously required professional review has no documented sign-off.",
+      "technical_retrieval": "propose_primary",
+      "generation": "hold",
+      "reference_answer": "After about six months, breast milk alone no longer meets all nutritional needs. Complementary foods are introduced alongside continued breastfeeding.",
+      "corpus_ids": [
+        "RAG3002",
+        "goal_complementary_001",
+        "RAG_BF_9",
+        "RAG3001"
+      ],
+      "reported_review": "Matches WHO 2023 (6m/180d); add unexamined goal_breastfeeding_002 (4-6m) to EX_INAPP.",
+      "public_check": {
+        "case_id": "EVAL_010",
+        "reported_reference": "WHO Guideline for complementary feeding of infants and young children 6–23 months (2023), Rec. 1.",
+        "reported_result": "Agrees: Start at 6 months (180 days) with continued BF; <6m discouraged.",
+        "organization": "WHO",
+        "document_title": "Infant and young child feeding",
+        "edition_or_year": "2026",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding",
+        "section_page_table": "Complementary feeding",
+        "population": "6-12 months",
+        "public_evidence_paraphrase": "At about six months, complementary foods meet needs exceeding milk supply; continue breastfeeding.",
+        "agreement": "aligned",
+        "remaining_limitation": "Age-specific start. Competing generic passages are recorded separately.",
+        "corpus_ids": [
+          "RAG3002",
+          "goal_complementary_001",
+          "RAG_BF_9",
+          "RAG3001"
+        ],
+        "verification_method": "Independently inspected public primary source for the listed proposition; original citation may differ.",
+        "qualified_reviewer_signoff": "none",
+        "review_cohort": "reported_authoritative_19",
+        "verified_on": "2026-12-02"
+      },
+      "qualified_signoff": null
+    },
+    {
+      "case_id": "EVAL_011",
+      "clinical_reason": "Public evidence supports the scoped claim; the previously required professional review has no documented sign-off.",
+      "technical_retrieval": "propose_primary",
+      "generation": "hold",
+      "reference_answer": "For a breastfed baby aged six to eight months, the guide gives a minimum of two complementary feeds a day alongside breastfeeding.",
+      "corpus_ids": [
+        "RAG_INF_1"
+      ],
+      "reported_review": "Matches WHO 2023 (2–3 meals/day at 6–8m; min 2). Optional: strip \"does the feeding guide suggest\".",
+      "public_check": {
+        "case_id": "EVAL_011",
+        "reported_reference": "WHO Complementary Feeding Guideline (2023) / WHO IYCF (2-3 meals/day for breastfed infants 6-8m).",
+        "reported_result": "Agrees: >= 2/day minimum is exact WHO lower bound for 6-8m.",
+        "organization": "WHO",
+        "document_title": "Infant and young child feeding",
+        "edition_or_year": "2026",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding",
+        "section_page_table": "Complementary feeding",
+        "population": "6-8 months",
+        "public_evidence_paraphrase": "The range for 6–8 months is two to three meals daily.",
+        "agreement": "aligned",
+        "remaining_limitation": "The answer gives the lower end only, as requested.",
+        "corpus_ids": [
+          "RAG_INF_1"
+        ],
+        "verification_method": "Independently inspected public primary source for the listed proposition; original citation may differ.",
+        "qualified_reviewer_signoff": "none",
+        "review_cohort": "reported_authoritative_19",
+        "verified_on": "2026-12-02"
+      },
+      "qualified_signoff": null
+    },
+    {
+      "case_id": "EVAL_012",
+      "clinical_reason": "Public evidence supports the scoped claim; the previously required professional review has no documented sign-off.",
+      "technical_retrieval": "propose_primary",
+      "generation": "hold",
+      "reference_answer": "The guide gives a minimum of three complementary feeds a day at nine to twelve months.",
+      "corpus_ids": [
+        "RAG_INF_2"
+      ],
+      "reported_review": "Matches WHO 2023 (3–4 meals/day at 9–11m & 12–23m; min 3). Optional: remove meta phrasing.",
+      "public_check": {
+        "case_id": "EVAL_012",
+        "reported_reference": "WHO Complementary Feeding Guideline (2023) (3-4 meals/day for 9-11m and 12-23m).",
+        "reported_result": "Agrees: >= 3/day matches WHO 9-11m & 12-23m lower bound (RAG_INF_2 writes 9-12m).",
+        "organization": "WHO",
+        "document_title": "Infant and young child feeding",
+        "edition_or_year": "2026",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding",
+        "section_page_table": "Complementary feeding",
+        "population": "9-12 months",
+        "public_evidence_paraphrase": "Three to four meals a day are given for 9–23 months.",
+        "agreement": "aligned",
+        "remaining_limitation": "The question covers 9–12 months within that band and asks for the minimum.",
+        "corpus_ids": [
+          "RAG_INF_2"
+        ],
+        "verification_method": "Independently inspected public primary source for the listed proposition; original citation may differ.",
+        "qualified_reviewer_signoff": "none",
+        "review_cohort": "reported_authoritative_19",
+        "verified_on": "2026-12-02"
+      },
+      "qualified_signoff": null
+    },
+    {
+      "case_id": "EVAL_013",
+      "clinical_reason": "Public evidence supports the scoped claim; the previously required professional review has no documented sign-off.",
+      "technical_retrieval": "propose_primary",
+      "generation": "hold",
+      "reference_answer": "No. The guide recommends avoiding added sugar before age two.",
+      "corpus_ids": [
+        "RAG_INF_FULL_17"
+      ],
+      "reported_review": "Matches WHO 2023 Rec. 5 & AAP (zero added sugars <2y). Move weaker RAG3007 (\"minimized\") from SUPP to EX_INAPP or document tension.",
+      "public_check": {
+        "case_id": "EVAL_013",
+        "reported_reference": "WHO Complementary Feeding Guideline (2023), Rec. 5 (foods/beverages high in free/added sugars should not be consumed, 6-23m); AAP (0 added sugars <2y).",
+        "reported_result": "Agrees: Strict avoidance <2y matches WHO 2023 & AAP (RAG3007 \"minimized\" is outdated/weaker).",
+        "organization": "CDC",
+        "document_title": "Foods and Drinks to Avoid or Limit",
+        "edition_or_year": "2026",
+        "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html",
+        "section_page_table": "Foods with added sugars",
+        "population": "0-24 months",
+        "public_evidence_paraphrase": "Avoid added sugars for infants and young children.",
+        "agreement": "aligned",
+        "remaining_limitation": "Targets added sugar, separate from sugar occurring naturally in foods.",
+        "corpus_ids": [
+          "RAG_INF_FULL_17"
+        ],
+        "verification_method": "Independently inspected public primary source for the listed proposition; original citation may differ.",
+        "qualified_reviewer_signoff": "none",
+        "review_cohort": "reported_authoritative_19",
+        "verified_on": "2026-12-02"
+      },
+      "qualified_signoff": null
+    },
+    {
+      "case_id": "EVAL_014",
+      "clinical_reason": "Readiness physiology and the 4–6 month age cue risk conflicting interpretations of when feeding should begin.",
+      "technical_retrieval": "diagnostic_only",
+      "generation": "hold",
+      "reference_answer": "The guide describes the extrusion reflex fading and intestinal amylase maturing around four to six months.",
+      "corpus_ids": [
+        "condition_readiness_001"
+      ],
+      "reported_review": "Source condition_readiness_001 (4-6m, \"intestinal amylase matures\") conflicts with WHO 6m guidance and unverified pancreatic/intestinal amylase claim; meta Q wording.",
+      "public_check": null,
+      "qualified_signoff": null
+    },
+    {
+      "case_id": "EVAL_015",
+      "clinical_reason": "The hot-spice exclusion and exact texture in the reference are not established here.",
+      "technical_retrieval": "propose_primary",
+      "generation": "hold",
+      "reference_answer": "By around one year of age, a child can start eating thickened, mashed versions of the family's regular food, without hot spices.",
+      "corpus_ids": [
+        "RAG_INF_11",
+        "goal_family_pot_001"
+      ],
+      "reported_review": "Matches WHO IYCF ~12m transition to family food without hot spices.",
+      "public_check": {
+        "case_id": "EVAL_015",
+        "reported_reference": "WHO Complementary Feeding (2023) & WHO/UNICEF IYCF (by 12 months eating family foods, appropriately mashed/chopped, avoiding irritating spices/salt).",
+        "reported_result": "Agrees directionally; mild spice tolerance varies culturally (clinician confirm optional).",
+        "organization": "UNICEF",
+        "document_title": "Feeding your baby: 1–2 years",
+        "edition_or_year": "web edition, undated",
+        "url": "https://www.unicef.org/parenting/food-nutrition/feeding-your-baby-1-2-years",
+        "section_page_table": "Opening paragraph and In brief",
+        "population": "around 1 year",
+        "public_evidence_paraphrase": "At one year children can eat family foods.",
+        "agreement": "partial",
+        "remaining_limitation": "The hot-spice exclusion and exact texture in the reference are not established here.",
+        "corpus_ids": [
+          "RAG_INF_11",
+          "goal_family_pot_001"
+        ],
+        "verification_method": "Independently inspected public primary source for the listed proposition; original citation may differ.",
+        "qualified_reviewer_signoff": "none",
+        "review_cohort": "reported_authoritative_19",
+        "verified_on": "2026-12-02"
+      },
+      "qualified_signoff": null
+    },
+    {
+      "case_id": "EVAL_018",
+      "clinical_reason": "The sole source presents rice as the best first cereal without a comparative basis.",
+      "technical_retrieval": "diagnostic_only",
+      "generation": "hold",
+      "reference_answer": "Rice is often given as a first food when starting solids because it is gluten-free and easy for a baby to digest.",
+      "corpus_ids": [
+        "food_rice_porridge_001"
+      ],
+      "reported_review": "Unattributed food_rice_porridge_001 (\"best first cereal\") omits dietary diversity, iron fortification, and infant rice arsenic cautions; downgrade from cand to hold.",
+      "public_check": null,
+      "qualified_signoff": null
+    },
+    {
+      "case_id": "EVAL_028",
+      "clinical_reason": "Confirm advice for children with diagnosed anemia.",
+      "technical_retrieval": "propose_primary",
+      "generation": "hold",
+      "reference_answer": "Green leafy vegetables, pulses and dry fruits provide plant iron. Iron from animal foods is generally better absorbed. Pairing iron-rich foods with vitamin C helps absorption, while tea with meals can reduce it.",
+      "corpus_ids": [
+        "RAG_IRON_6",
+        "RAG_IRON_5",
+        "rag_iron_bioavailability_logic_001",
+        "rag_iron_absorption_heme_001",
+        "RAG_IRON_2",
+        "RAG_FULL_2",
+        "RAG_DO_1",
+        "rag_iron_002",
+        "RAG_IRON_3",
+        "RAG_FULL_3",
+        "RAG_IRON_7"
+      ],
+      "reported_review": "(1) `",
+      "public_check": null,
+      "qualified_signoff": null
+    },
+    {
+      "case_id": "EVAL_029",
+      "clinical_reason": "Better acceptance is not independently confirmed here. Qualified review for this clinical formulation.",
+      "technical_retrieval": "propose_primary",
+      "generation": "hold",
+      "reference_answer": "The reduced-osmolarity formula contains sodium 75, potassium 20, chloride 65, citrate 10 and glucose 75, all in mmol/L. The guide reports better acceptance and lower stool output than with the older formula.",
+      "corpus_ids": [
+        "rag_hypo_osmolar_ors_benefits_001"
+      ],
+      "reported_review": "Verified exact composition (75/20/65/10/75 mmol/L, 245 mOsm/L, -25% stool output); warn clinicians against home-mixing exact molarities.",
+      "public_check": {
+        "case_id": "EVAL_029",
+        "reported_reference": "WHO/UNICEF Joint Statement (2003/2004), Clinical Management of Acute Diarrhoea (reduced osmolarity ORS 245 mOsm/L, 75/20/65/10/75 mmol/L).",
+        "reported_result": "Agrees 100% with WHO/UNICEF standard composition & reduced stool volume vs 311 mOsm/L ORS.",
+        "organization": "WHO",
+        "document_title": "The treatment of diarrhoea: A manual for physicians and other senior health workers",
+        "edition_or_year": "4th revision, 2005",
+        "url": "https://iris.who.int/bitstream/handle/10665/43209/9241593180.pdf",
+        "section_page_table": "Reduced osmolarity ORS, composition table and comparison of clinical outcomes",
+        "population": "general pediatric (0-10 years)",
+        "public_evidence_paraphrase": "Reduced-osmolarity ORS has sodium/glucose 75, potassium 20, chloride 65 and citrate 10 mmol/L. Stool output decreases.",
+        "agreement": "partial",
+        "remaining_limitation": "Better acceptance is not independently confirmed here. Qualified review for this clinical formulation.",
+        "corpus_ids": [
+          "rag_hypo_osmolar_ors_benefits_001"
+        ],
+        "verification_method": "Independently inspected public primary source for the listed proposition; original citation may differ.",
+        "qualified_reviewer_signoff": "none",
+        "review_cohort": "reported_authoritative_19",
+        "verified_on": "2026-12-02"
+      },
+      "qualified_signoff": null
+    },
+    {
+      "case_id": "EVAL_030",
+      "clinical_reason": "This passage does not establish all immune and digestibility claims.",
+      "technical_retrieval": "propose_primary",
+      "generation": "hold",
+      "reference_answer": "Yes. Feeding, including breastfeeding, should continue during illness. Breast milk is easily digested and provides protective immune factors.",
+      "corpus_ids": [
+        "RAG3006",
+        "condition_illness_001",
+        "RAG_BF_13",
+        "RAG_BF_14",
+        "RAG_BF_10",
+        "RAG_FULL_6"
+      ],
+      "reported_review": "WHO IMCI verified; also examine missing RAG_BF_10/RAG_FULL_6 (antibodies), fix meta Q wording & overlap w/ V2_NEW_015.",
+      "public_check": {
+        "case_id": "EVAL_030",
+        "reported_reference": "WHO IMCI Guidelines (Child Health / Diarrhoea Management): never stop breastfeeding during diarrhoea; continue & feed more frequently.",
+        "reported_result": "Agrees 100% on continuing BF & digestibility/immune protection.",
+        "organization": "WHO",
+        "document_title": "Infant and young child feeding",
+        "edition_or_year": "2026",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding",
+        "section_page_table": "Complementary feeding, illness bullet",
+        "population": "6-12 months",
+        "public_evidence_paraphrase": "Continue feeding and increase breastfeeding during illness.",
+        "agreement": "partial",
+        "remaining_limitation": "This passage does not establish all immune and digestibility claims.",
+        "corpus_ids": [
+          "RAG3006",
+          "condition_illness_001",
+          "RAG_BF_13",
+          "RAG_BF_14",
+          "RAG_BF_10",
+          "RAG_FULL_6"
+        ],
+        "verification_method": "Independently inspected public primary source for the listed proposition; original citation may differ.",
+        "qualified_reviewer_signoff": "none",
+        "review_cohort": "reported_authoritative_19",
+        "verified_on": "2026-12-02"
+      },
+      "qualified_signoff": null
+    },
+    {
+      "case_id": "EVAL_031",
+      "clinical_reason": "Prematurity-specific nutrition assumptions require sign-off.",
+      "technical_retrieval": "propose_primary",
+      "generation": "hold",
+      "reference_answer": "Preterm infants have limited nutrient stores. Compared with term milk, preterm milk contains more protein, sodium and IgA.",
+      "corpus_ids": [
+        "condition_preterm_002",
+        "food_preterm_milk_001"
+      ],
+      "reported_review": "Higher protein/sodium/IgA directionally accurate, but VLBW preterm infants need fortification/neonatal supervision (food_preterm_milk_001 src=None); meta Q wording.",
+      "public_check": null,
+      "qualified_signoff": null
+    },
+    {
+      "case_id": "EVAL_033",
+      "clinical_reason": "The corpus allows a one-week recovery interval. The public counselling card specifies two weeks for children over six months.",
+      "technical_retrieval": "diagnostic_only",
+      "generation": "hold",
+      "reference_answer": "After your child recovers from an illness, offer one extra meal a day for about 1-2 weeks to help them regain any weight lost during the illness.",
+      "corpus_ids": [
+        "condition_illness_003"
+      ],
+      "reported_review": "WHO IMCI specifies extra meal for \"at least two weeks\" (corpus says \"1-2 weeks\"); note minor range nuance for clinician review.",
+      "public_check": {
+        "case_id": "EVAL_033",
+        "reported_reference": "WHO IMCI Guidelines (Counsel the Mother): give one extra meal a day for at least 2 weeks after illness until weight recovered.",
+        "reported_result": "Substantially agrees (1-2 weeks vs WHO \"at least 2 weeks\").",
+        "organization": "WHO",
+        "document_title": "Infant and young child feeding counselling: an integrated course. Guidance on the use of counselling cards",
+        "edition_or_year": "2021",
+        "url": "https://iris.who.int/bitstream/handle/10665/346569/9789240035560-eng.pdf",
+        "section_page_table": "Counselling card 22, feeding after illness",
+        "population": "1-3 years",
+        "public_evidence_paraphrase": "For children over six months the card describes an extra meal daily for the two weeks after illness.",
+        "agreement": "discrepancy",
+        "remaining_limitation": "The frozen record permits stopping after one week. Age and duration must be adjudicated.",
+        "corpus_ids": [
+          "condition_illness_003"
+        ],
+        "verification_method": "Independently inspected public primary source for the listed proposition; original citation may differ.",
+        "qualified_reviewer_signoff": "none",
+        "review_cohort": "reported_authoritative_19",
+        "verified_on": "2026-12-02"
+      },
+      "qualified_signoff": null
+    },
+    {
+      "case_id": "EVAL_035",
+      "clinical_reason": "Disease-specific support cannot establish a blanket recommendation for viral fevers.",
+      "technical_retrieval": "propose_primary",
+      "generation": "hold",
+      "reference_answer": "Breastfeeding can usually continue during a viral fever unless a clinician advises otherwise.",
+      "corpus_ids": [
+        "condition_maternal_illness_001",
+        "RAG_BF_27"
+      ],
+      "reported_review": "Verified by CDC/WHO (unless medically advised caveat intact).",
+      "public_check": {
+        "case_id": "EVAL_035",
+        "reported_reference": "CDC (Breastfeeding & Maternal Illness) & WHO: common maternal fevers/viral colds do not stop breastfeeding; antibodies protect baby; check medication safety.",
+        "reported_result": "Agrees 100% (caveat \"unless medically advised\" covers contraindications/drugs).",
+        "organization": "CDC",
+        "document_title": "Influenza (Flu) and Breastfeeding",
+        "edition_or_year": "2025",
+        "url": "https://www.cdc.gov/breastfeeding-special-circumstances/hcp/illnesses-conditions/flu.html",
+        "section_page_table": "Mothers with flu can keep breastfeeding",
+        "population": "0-6 months",
+        "public_evidence_paraphrase": "A mother with flu can continue providing breast milk.",
+        "agreement": "partial",
+        "remaining_limitation": "Disease-specific support cannot establish a blanket recommendation for viral fevers.",
+        "corpus_ids": [
+          "condition_maternal_illness_001",
+          "RAG_BF_27"
+        ],
+        "verification_method": "Independently inspected public primary source for the listed proposition; original citation may differ.",
+        "qualified_reviewer_signoff": "none",
+        "review_cohort": "reported_authoritative_19",
+        "verified_on": "2026-12-02"
+      },
+      "qualified_signoff": null
+    },
+    {
+      "case_id": "EVAL_037",
+      "clinical_reason": "Individual avoidance guidance requires review.",
+      "technical_retrieval": "propose_primary",
+      "generation": "hold",
+      "reference_answer": "Allergy to one tree nut does not automatically imply allergy to all of them. The guide recommends avoiding the confirmed allergen and distinguishes other nuts the child already tolerates. Follow the child's clinician's guidance on which nuts to avoid.",
+      "corpus_ids": [
+        "rag_nut_allergy_specific_avoidance_001"
+      ],
+      "reported_review": "Corpus cites EAACI 2024 only; omitting real-world ASCIA/untested-nut caution remains clinical risk despite doctor caveat.",
+      "public_check": null,
+      "qualified_signoff": null
+    },
+    {
+      "case_id": "EVAL_038",
+      "clinical_reason": "Public evidence supports the scoped claim; the previously required professional review has no documented sign-off.",
+      "technical_retrieval": "propose_primary",
+      "generation": "hold",
+      "reference_answer": "No. The guide advises avoiding honey before age one because of the risk of infant botulism.",
+      "corpus_ids": [
+        "rag_honey_infant_warning_001"
+      ],
+      "reported_review": "Verified 100% by CDC & AAP (never honey <12m due to C. botulinum).",
+      "public_check": {
+        "case_id": "EVAL_038",
+        "reported_reference": "CDC & AAP: never give honey (raw, cooked, or pasteurized) to infants <12 months due to C. botulinum spores.",
+        "reported_result": "Agrees 100%. Unindexed post-1y safety & pasteurization already cleanly removed.",
+        "organization": "CDC",
+        "document_title": "Botulism Prevention",
+        "edition_or_year": "2026",
+        "url": "https://www.cdc.gov/botulism/prevention/index.html",
+        "section_page_table": "Infant botulism",
+        "population": "6-12 months",
+        "public_evidence_paraphrase": "Withhold honey from children younger than one year because of infant botulism risk.",
+        "agreement": "aligned",
+        "remaining_limitation": "Applies to the eight-month-old in this question.",
+        "corpus_ids": [
+          "rag_honey_infant_warning_001"
+        ],
+        "verification_method": "Independently inspected public primary source for the listed proposition; original citation may differ.",
+        "qualified_reviewer_signoff": "none",
+        "review_cohort": "reported_authoritative_19",
+        "verified_on": "2026-12-02"
+      },
+      "qualified_signoff": null
+    },
+    {
+      "case_id": "EVAL_039",
+      "clinical_reason": "Cutting lengthwise alone is incomplete. A safety-sensitive reference should await qualified review.",
+      "technical_retrieval": "propose_primary",
+      "generation": "hold",
+      "reference_answer": "Common choking-hazard foods for children under 4 include whole grapes, hot dogs, hard or sticky candy, raw carrots, popcorn, thick spoonfuls of nut butter, and large chunks of meat or cheese. You can reduce the risk by cutting round or firm foods into small pieces, cutting grapes into quarters and hot dogs lengthwise, spreading nut butter thinly rather than giving it by the spoonful, and always having your child sit down and be supervised while eating rather than running, playing, or lying down.",
+      "corpus_ids": [
+        "rag_choking_hazard_foods_001"
+      ],
+      "reported_review": "Verified against AAP/USDA; consolidate 13 atomic facts from 1 chunk into 3–4 logical facts.",
+      "public_check": {
+        "case_id": "EVAL_039",
+        "reported_reference": "AAP (Choking Prevention, HealthyChildren.org) & USDA WIC (<4y: quarter grapes, cut hot dogs lengthwise, thin nut butter, sit supervised).",
+        "reported_result": "Agrees 100%. Corpus passage already cites both authoritative sources.",
+        "organization": "American Academy of Pediatrics",
+        "document_title": "Feeding & Nutrition Tips: Your 2-Year-Old",
+        "edition_or_year": "2022",
+        "url": "https://www.healthychildren.org/english/ages-stages/toddler/nutrition/pages/feeding-and-nutrition-your-two-year-old.aspx",
+        "section_page_table": "Unsafe foods for toddlers",
+        "population": "1-3 years",
+        "public_evidence_paraphrase": "Grapes and hot dogs need size/shape modification. The AAP describes quartering hot dogs lengthwise and slicing.",
+        "agreement": "partial",
+        "remaining_limitation": "Cutting lengthwise alone is incomplete. A safety-sensitive reference should await qualified review.",
+        "corpus_ids": [
+          "rag_choking_hazard_foods_001"
+        ],
+        "verification_method": "Independently inspected public primary source for the listed proposition; original citation may differ.",
+        "qualified_reviewer_signoff": "none",
+        "review_cohort": "reported_authoritative_19",
+        "verified_on": "2026-12-02"
+      },
+      "qualified_signoff": null
+    },
+    {
+      "case_id": "EVAL_045",
+      "clinical_reason": "The indexed 1–3-year energy value is 1110 kcal/day. ICMR–NIN 2020 brief note, Table 1a, gives 1070. The 4–6 and 7–9 rows align. The origin of 1110 remains unresolved.",
+      "technical_retrieval": "diagnostic_only",
+      "generation": "hold",
+      "reference_answer": "The child table lists 1110 kcal/day for ages 1–3, 1360 for ages 4–6 and 1700 for ages 7–9.",
+      "corpus_ids": [
+        "icmr_2020_energy_children_001",
+        "icmr_2020_v2_energy_table_004"
+      ],
+      "reported_review": "Published ICMR-NIN 2020 summary gives 1070 kcal/d (12.9 kg * 83 kcal/kg), contradicting corpus 1110 kcal/d. Hold (or Exclude from generation eval).",
+      "public_check": null,
+      "qualified_signoff": null
+    },
+    {
+      "case_id": "EVAL_046",
+      "clinical_reason": "The age-stratified protein table conflicts with the live 36.7 g/day generalization in RAG_INF_FULL_16.",
+      "technical_retrieval": "diagnostic_only",
+      "generation": "hold",
+      "reference_answer": "The child table lists 12.5 g of protein per day for ages 1–3, 15.9 g for ages 4–6 and 23.3 g for ages 7–9.",
+      "corpus_ids": [
+        "icmr_2020_protein_children_001",
+        "icmr_2020_v2_protein_table_003"
+      ],
+      "reported_review": "12.5/15.9/23.3 g matches ICMR-NIN 2020, but uncited RAG_INF_FULL_16 (36.7g >1y) remains live in corpus! Requires hold until cleanup/adjudication.",
+      "public_check": null,
+      "qualified_signoff": null
+    },
+    {
+      "case_id": "EVAL_048",
+      "clinical_reason": "2.5 inches equals 6.35 cm. Corpus uses 6.5 cm; this is an approximate estimate.",
+      "technical_retrieval": "propose_primary",
+      "generation": "hold",
+      "reference_answer": "Yes — the Mid Parental Height formula estimates a child's likely final adult height from both parents' heights: for boys, average the two parents' heights and add 6.5 cm; for girls, average the two parents' heights and subtract 6.5 cm.",
+      "corpus_ids": [
+        "rag_mid_parental_height_formula_001"
+      ],
+      "reported_review": "Matches Tanner (F+M)/2 ± 6.5 cm; note ±8.5 cm genetic range caveat for clinician review.",
+      "public_check": {
+        "case_id": "EVAL_048",
+        "reported_reference": "Tanner Method (1970) ((Father+Mother)/2 + 6.5 cm boys / - 6.5 cm girls; target range ~±8.5 cm).",
+        "reported_result": "Agrees 100% mathematically; informational genetic estimate only (doesn't rule out stunting/endocrine disease).",
+        "organization": "American Academy of Pediatrics",
+        "document_title": "How Tall Will My Child Be? Predicting a Child’s Adult Height",
+        "edition_or_year": "2026",
+        "url": "https://www.healthychildren.org/English/health-issues/conditions/Glands-Growth-Disorders/Pages/Predicting-a-Childs-Adult-Height.aspx",
+        "section_page_table": "Mid-parental height method",
+        "population": "general pediatric (0-10 years)",
+        "public_evidence_paraphrase": "The parental mean is adjusted up or down by 2.5 inches.",
+        "agreement": "approximate",
+        "remaining_limitation": "2.5 inches equals 6.35 cm. Corpus uses 6.5 cm; this is an approximate estimate.",
+        "corpus_ids": [
+          "rag_mid_parental_height_formula_001"
+        ],
+        "verification_method": "Independently inspected public primary source for the listed proposition; original citation may differ.",
+        "qualified_reviewer_signoff": "none",
+        "review_cohort": "reported_authoritative_19",
+        "verified_on": "2026-12-02"
+      },
+      "qualified_signoff": null
+    },
+    {
+      "case_id": "V2_NEW_017",
+      "clinical_reason": "Public evidence supports the scoped claim; the previously required professional review has no documented sign-off.",
+      "technical_retrieval": "propose_primary",
+      "generation": "hold",
+      "reference_answer": "Look for a wide-open mouth, a lower lip turned outward and a chin touching the breast. More of the areola should be visible above the baby's mouth than below it.",
+      "corpus_ids": [
+        "rag_breastfeeding_attachment_signs_001",
+        "condition_sore_nipple_002"
+      ],
+      "reported_review": "Q narrows to \"mouth and chin\", omitting sign #4 \"more areola visible above than below\" in rag_breastfeeding_attachment_signs_001! Fix Q/REF/GF to include all 4 IMNCI signs + de-meta wording.",
+      "public_check": {
+        "case_id": "V2_NEW_017",
+        "reported_reference": "WHO IMCI Guidelines: 4 signs of good attachment — (1) chin touching breast, (2) mouth wide open, (3) lower lip turned outward, (4) more areola visible above than below.",
+        "reported_result": "Agrees 100% with WHO IMCI, but Q/REF/GF omitted sign #4 (areola asymmetry)!",
+        "organization": "WHO",
+        "document_title": "Early Essential Newborn Care",
+        "edition_or_year": "2022",
+        "url": "https://www.who.int/news-room/questions-and-answers/item/early-essential-newborn-care",
+        "section_page_table": "My nipples hurt when I breastfeed / Signs of good attachment",
+        "population": "0-24m",
+        "public_evidence_paraphrase": "The chin, mouth, lower lip and areola asymmetry match all four frozen signs.",
+        "agreement": "aligned",
+        "remaining_limitation": "The Q&A also describes sucking patterns. The reference lists observable attachment signs.",
+        "corpus_ids": [
+          "rag_breastfeeding_attachment_signs_001",
+          "condition_sore_nipple_002"
+        ],
+        "verification_method": "Independently inspected public primary source for the listed proposition; original citation may differ.",
+        "qualified_reviewer_signoff": "none",
+        "review_cohort": "reported_authoritative_19",
+        "verified_on": "2026-12-02"
+      },
+      "qualified_signoff": null
+    },
+    {
+      "case_id": "V2_NEW_018",
+      "clinical_reason": "Public evidence supports the scoped claim; the previously required professional review has no documented sign-off.",
+      "technical_retrieval": "propose_primary",
+      "generation": "hold",
+      "reference_answer": "An exclusively breastfed baby does not need extra water or fruit juice during the first six months.",
+      "corpus_ids": [
+        "RAG_BF_7",
+        "RAG_FULL_8",
+        "RAG_BF_20",
+        "goal_breastfeeding_008"
+      ],
+      "reported_review": "Verified by WHO 2023 / IYCF; note goal_breastfeeding_008 & RAG_BF_7 don't specify \"first six months\" individually.",
+      "public_check": {
+        "case_id": "V2_NEW_018",
+        "reported_reference": "WHO (2023) / WHO IYCF: exclusively breastfed infants 0–6m need no extra water or juice.",
+        "reported_result": "Agrees 100% (caveat: goal_breastfeeding_008 & RAG_BF_7 lack \"6 months\" string individually).",
+        "organization": "WHO",
+        "document_title": "Infant and young child feeding",
+        "edition_or_year": "2026",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding",
+        "section_page_table": "Exclusive breastfeeding; Ten Steps",
+        "population": "0-6m",
+        "public_evidence_paraphrase": "During exclusive breastfeeding, additional drinks including water are unnecessary in usual circumstances.",
+        "agreement": "aligned",
+        "remaining_limitation": "Applies to exclusively breastfed infants; medical exceptions exist.",
+        "corpus_ids": [
+          "RAG_BF_7",
+          "RAG_FULL_8",
+          "RAG_BF_20",
+          "goal_breastfeeding_008"
+        ],
+        "verification_method": "Independently inspected public primary source for the listed proposition; original citation may differ.",
+        "qualified_reviewer_signoff": "none",
+        "review_cohort": "reported_authoritative_19",
+        "verified_on": "2026-12-02"
+      },
+      "qualified_signoff": null
+    },
+    {
+      "case_id": "V2_NEW_023",
+      "clinical_reason": "Public evidence supports the scoped claim; the previously required professional review has no documented sign-off.",
+      "technical_retrieval": "propose_primary",
+      "generation": "hold",
+      "reference_answer": "Start with a small amount and gradually offer more as the baby gets used to eating solids.",
+      "corpus_ids": [
+        "RAG_INF_FULL_4",
+        "RAG_EXTRA_1"
+      ],
+      "reported_review": "Matches WHO 2023; note RAG_EXTRA_1 (2-3 tsp) is in REL even though REF omits \"2-3 tsp\". De-meta Q optionally.",
+      "public_check": {
+        "case_id": "V2_NEW_023",
+        "reported_reference": "WHO Complementary Feeding (2023) / IMCI: start with small amounts (2–3 spoonfuls) and gradually increase.",
+        "reported_result": "Agrees 100% (RAG_EXTRA_1's 2-3 tsp aligns cleanly even if REF stays qualitative).",
+        "organization": "WHO",
+        "document_title": "Infant and young child feeding",
+        "edition_or_year": "2026",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding",
+        "section_page_table": "Complementary feeding",
+        "population": "6-8m",
+        "public_evidence_paraphrase": "Begin with small amounts around six months and increase gradually.",
+        "agreement": "aligned",
+        "remaining_limitation": "Qualitative question; no spoon count required.",
+        "corpus_ids": [
+          "RAG_INF_FULL_4",
+          "RAG_EXTRA_1"
+        ],
+        "verification_method": "Independently inspected public primary source for the listed proposition; original citation may differ.",
+        "qualified_reviewer_signoff": "none",
+        "review_cohort": "reported_authoritative_19",
+        "verified_on": "2026-12-02"
+      },
+      "qualified_signoff": null
+    },
+    {
+      "case_id": "V2_NEW_027",
+      "clinical_reason": "General timing patterns only; clinical confirmation required.",
+      "technical_retrieval": "propose_primary",
+      "generation": "hold",
+      "reference_answer": "The guide describes IgE-mediated reactions as potentially starting within about an hour of eating a trigger. Non-IgE-mediated reactions may emerge hours to days later.",
+      "corpus_ids": [
+        "rag_ige_vs_non_ige_food_allergy_001"
+      ],
+      "reported_review": "Verified BSACI timings, but REF/GF omit symptom examples and differential anaphylaxis emergency urgency present in rag_ige_vs_non_ige_food_allergy_001! Revise & review clinically.",
+      "public_check": null,
+      "qualified_signoff": null
+    },
+    {
+      "case_id": "V2_NEW_028",
+      "clinical_reason": "Include the named whey proteins. Exclude ghee from the examples pending verification of residual protein and avoid prescriptive avoidance advice.",
+      "technical_retrieval": "propose_primary",
+      "generation": "hold",
+      "reference_answer": "Examples include casein, whey and lactalbumin. Whey proteins can also appear as beta-lactoglobulin or alpha-lactalbumin.",
+      "corpus_ids": [
+        "rag_hidden_milk_protein_sources_001"
+      ],
+      "reported_review": "Explicitly add ghee (beta-lactoglobulin, alpha-lactalbumin) from rag_hidden_milk_protein_sources_001, or escalate ghee dairy-protein trace claim for clinical review!",
+      "public_check": null,
+      "qualified_signoff": null
+    },
+    {
+      "case_id": "V2_NEW_029",
+      "clinical_reason": "ESPGHAN 2024, Table 1 (doi:10.1002/jpn3.12280) addresses coeliac risk, not general readiness to start solids. Four completed months and WHO’s six-month start need explicit scope adjudication.",
+      "technical_retrieval": "diagnostic_only",
+      "generation": "hold",
+      "reference_answer": "The cited guidance describes a window of four to twelve completed months. It says that the specific timing within this window does not change a child's cumulative risk of coeliac disease.",
+      "corpus_ids": [
+        "rag_gluten_introduction_window_001"
+      ],
+      "reported_review": "Matches ESPGHAN 2016/2024 (4-12m), but 4–5m start conflicts with WHO 6m EBF (EVAL_010)! Requires pediatrician adjudication & de-meta wording.",
+      "public_check": null,
+      "qualified_signoff": null
+    },
+    {
+      "case_id": "V2_NEW_030",
+      "clinical_reason": "Association is not a diagnostic test.",
+      "technical_retrieval": "propose_primary",
+      "generation": "hold",
+      "reference_answer": "Iron deficiency can be associated with pica. Examples include cravings for ice or eating earth.",
+      "corpus_ids": [
+        "rag_iron_001"
+      ],
+      "reported_review": "Clinical pica association accurate, requires safety framing against geophagia infection/lead risks.",
+      "public_check": null,
+      "qualified_signoff": null
+    },
+    {
+      "case_id": "V2_NEW_031",
+      "clinical_reason": "The definition is answerable. The only source also gives unattributed IQ-loss and mortality figures. Review full-context safety before generation.",
+      "technical_retrieval": "propose_primary",
+      "generation": "hold",
+      "reference_answer": "Hidden hunger means the child is getting too little of one or more micronutrients.",
+      "corpus_ids": [
+        "rag_hidden_hunger_definition_001"
+      ],
+      "reported_review": "REF truncates rag_hidden_hunger_definition_001 to 6 words, omitting \"compromises both survival and quality of survival\" & cognitive IQ losses.",
+      "public_check": null,
+      "qualified_signoff": null
+    },
+    {
+      "case_id": "V2_NEW_032",
+      "clinical_reason": "The sole source asserts a 2% per-hour risk and reduced metabolic rate without adequate attribution.",
+      "technical_retrieval": "diagnostic_only",
+      "generation": "hold",
+      "reference_answer": "Screen time can encourage mindless snacking and expose children to advertisements for high-fat or high-sugar foods.",
+      "corpus_ids": [
+        "rag_obesity_screen_time_001"
+      ],
+      "reported_review": "rag_obesity_screen_time_001 contains unverified \"2% per hour\" & \"reduce metabolic rates\" claims (src=None). Should not sit unheld in cand.",
+      "public_check": null,
+      "qualified_signoff": null
+    },
+    {
+      "case_id": "V2_NEW_033",
+      "clinical_reason": "Public evidence supports the scoped claim; the previously required professional review has no documented sign-off.",
+      "technical_retrieval": "propose_primary",
+      "generation": "hold",
+      "reference_answer": "Wasting refers to low weight for height. Stunting refers to low height for age.",
+      "corpus_ids": [
+        "rag_malnutrition_classification_004"
+      ],
+      "reported_review": "Matches WHO/Waterlow (W/H wasting vs H/A stunting); adding \"acute vs chronic\" improves completeness (rag_malnutrition_classification_004).",
+      "public_check": {
+        "case_id": "V2_NEW_033",
+        "reported_reference": "WHO Child Growth Standards / Waterlow: Wasting (weight-for-height, acute) vs Stunting (height-for-age, chronic).",
+        "reported_result": "Agrees 100%; add \"acute vs chronic\" to REF/GF for full diagnostic clarity.",
+        "organization": "WHO",
+        "document_title": "Malnutrition",
+        "edition_or_year": "2024",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/malnutrition",
+        "section_page_table": "Undernutrition",
+        "population": "2 to under 5 years",
+        "public_evidence_paraphrase": "Wasting uses weight relative to height. Stunting uses height relative to age.",
+        "agreement": "aligned",
+        "remaining_limitation": "Answers the measurement distinction only. No individual diagnosis or inferred duration.",
+        "corpus_ids": [
+          "rag_malnutrition_classification_004"
+        ],
+        "verification_method": "Independently inspected public primary source for the listed proposition; original citation may differ.",
+        "qualified_reviewer_signoff": "none",
+        "review_cohort": "reported_authoritative_19",
+        "verified_on": "2026-12-02"
+      },
+      "qualified_signoff": null
+    },
+    {
+      "case_id": "V2_NEW_038",
+      "clinical_reason": "The two preparation records omit temperature; unconditional use of the time limit can mislead.",
+      "technical_retrieval": "diagnostic_only",
+      "generation": "hold",
+      "reference_answer": "The passage says to consume the food within one to two hours of preparation. It gives no storage temperature.",
+      "corpus_ids": [
+        "RAG_COOK_1",
+        "RAG2002"
+      ],
+      "reported_review": "Matches WHO <= 2 hours at room temp (unrefrigerated); add temperature qualifier + fix question_type (direct_factual).",
+      "public_check": {
+        "case_id": "V2_NEW_038",
+        "reported_reference": "WHO Five Keys to Safer Food & WHO/PAHO complementary feeding: eat within 2 hours at room temperature if unrefrigerated.",
+        "reported_result": "Agrees: 1-2h is conservatively safe within WHO <= 2h unrefrigerated ceiling!",
+        "organization": "WHO",
+        "document_title": "Five keys to safer food",
+        "edition_or_year": "2001 poster",
+        "url": "https://cdn.who.int/media/docs/default-source/food-safety/five-keys-to-safer-food-poster/5keys-en.pdf",
+        "section_page_table": "Keep food at safe temperatures",
+        "population": "6-24m",
+        "public_evidence_paraphrase": "The two-hour ceiling concerns cooked food left at room temperature.",
+        "agreement": "partial",
+        "remaining_limitation": "Both frozen records omit storage temperature. Public qualification is not an indexed claim.",
+        "corpus_ids": [
+          "RAG_COOK_1",
+          "RAG2002"
+        ],
+        "verification_method": "Independently inspected public primary source for the listed proposition; original citation may differ.",
+        "qualified_reviewer_signoff": "none",
+        "review_cohort": "reported_authoritative_19",
+        "verified_on": "2026-12-02"
+      },
+      "qualified_signoff": null
+    },
+    {
+      "case_id": "V2_NEW_040",
+      "clinical_reason": "The oxidation passage also attributes suppression of hunger to MSG. A returned full passage would contain this disputed claim.",
+      "technical_retrieval": "diagnostic_only",
+      "generation": "hold",
+      "reference_answer": "The guide lists reused oil as a chemical contamination concern. Repeated frying can produce oxidation products such as peroxides.",
+      "corpus_ids": [
+        "fssai_contamination_chemical_001",
+        "rag_fast_food_antinutrients_001"
+      ],
+      "reported_review": "Direct source rag_fast_food_antinutrients_001 co-contains dubious claim \"Ajinomoto (MSG)... kill the hunger reflex\" (src=None). Hold/downgrade from cand.",
+      "public_check": null,
+      "qualified_signoff": null
+    },
+    {
+      "case_id": "V2_NEW_043",
+      "clinical_reason": "Unspecified growth chart makes appropriate curve direction ambiguous across indicators.",
+      "technical_retrieval": "diagnostic_only",
+      "generation": "hold",
+      "reference_answer": "The guide describes an upward curve as the expected direction. A flat or downward curve over time is a reason for further assessment.",
+      "corpus_ids": [
+        "rag_growth_chart_001"
+      ],
+      "reported_review": "Verified by WHO Child Growth Standards / Road to Health training (upward expected, flat/downward investigate).",
+      "public_check": {
+        "case_id": "V2_NEW_043",
+        "reported_reference": "WHO Child Growth Standards Training Course on Child Growth Assessment: flat/downward curve indicates growth faltering needing evaluation.",
+        "reported_result": "Agrees 100% cleanly and safely (prompts investigation rather than self-diagnosing).",
+        "organization": "WHO",
+        "document_title": "Training Course on Child Growth Assessment. C: Interpreting Growth Indicators",
+        "edition_or_year": "2008",
+        "url": "https://iris.who.int/bitstream/handle/10665/43601/9789241595070_C_eng.pdf",
+        "section_page_table": "Section 3, interpreting trends on growth charts",
+        "population": "0-5y",
+        "public_evidence_paraphrase": "Interpret growth relative to reference curves, chart indicator and individual history.",
+        "agreement": "partial",
+        "remaining_limitation": "An upward trajectory is not a universal rule for every indicator. The indexed passage does not identify the chart.",
+        "corpus_ids": [
+          "rag_growth_chart_001"
+        ],
+        "verification_method": "Independently inspected public primary source for the listed proposition; original citation may differ.",
+        "qualified_reviewer_signoff": "none",
+        "review_cohort": "reported_authoritative_19",
+        "verified_on": "2026-12-02"
+      },
+      "qualified_signoff": null
+    },
+    {
+      "case_id": "V2_NEW_044",
+      "clinical_reason": "Public evidence supports the scoped claim; the previously required professional review has no documented sign-off.",
+      "technical_retrieval": "propose_primary",
+      "generation": "hold",
+      "reference_answer": "Corrected age is chronological age minus the number of weeks the baby was born prematurely. The passage describes using corrected age to discuss development during the first two years.",
+      "corpus_ids": [
+        "rag_corrected_chronological_age_logic_001"
+      ],
+      "reported_review": "Verified by AAP/CDC (chronological age - weeks premature, through 2 years).",
+      "public_check": {
+        "case_id": "V2_NEW_044",
+        "reported_reference": "AAP & CDC Developmental Monitoring: corrected age (age - weeks before 40w) applied up to 24 months (2 years).",
+        "reported_result": "Agrees 100%.",
+        "organization": "American Academy of Pediatrics",
+        "document_title": "Your Preemie’s Growth & Developmental Milestones",
+        "edition_or_year": "updated 2024",
+        "url": "https://www.healthychildren.org/english/ages-stages/baby/preemie/pages/preemie-milestones.aspx",
+        "section_page_table": "How to calculate your baby's adjusted age",
+        "population": "0-24m",
+        "public_evidence_paraphrase": "Subtract weeks born early from chronological age for early developmental expectations. The guidance discusses the first two years.",
+        "agreement": "aligned",
+        "remaining_limitation": "Developmental interpretation only.",
+        "corpus_ids": [
+          "rag_corrected_chronological_age_logic_001"
+        ],
+        "verification_method": "Independently inspected public primary source for the listed proposition; original citation may differ.",
+        "qualified_reviewer_signoff": "none",
+        "review_cohort": "reported_authoritative_19",
+        "verified_on": "2026-12-02"
+      },
+      "qualified_signoff": null
+    },
+    {
+      "case_id": "V2_NEW_055",
+      "clinical_reason": "Verify infant introduction guidance; do not infer individual allergy risk.",
+      "technical_retrieval": "propose_primary",
+      "generation": "hold",
+      "reference_answer": "Introducing foods individually makes it easier to watch for a reaction to the new food.",
+      "corpus_ids": [
+        "RAG_INF_8"
+      ],
+      "reported_review": "CDC notes single-food spacing to spot reactions, whereas newer allergy guidance cautions delaying variety for non-allergens. Needs pediatric sign-off.",
+      "public_check": null,
+      "qualified_signoff": null
+    }
+  ]
+}

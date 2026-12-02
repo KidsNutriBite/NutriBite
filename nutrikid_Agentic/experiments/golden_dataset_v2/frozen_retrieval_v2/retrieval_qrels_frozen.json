@@ -1,0 +1,273 @@
+{
+  "EVAL_001": {
+    "RAG_GUIDELINE_1": 1,
+    "RAG_INTRO_6": 1,
+    "RAG_GROUP_1": 1
+  },
+  "EVAL_003": {
+    "RAG_PROTEIN_2": 1
+  },
+  "EVAL_004": {
+    "rag_soluble_vs_insoluble_fiber_001": 1,
+    "rag_fiber_001": 1,
+    "RAG_CARB_2": 1
+  },
+  "EVAL_005": {
+    "RAG_VITAMIN_1": 1
+  },
+  "EVAL_006": {
+    "RAG_IRON_3": 1,
+    "RAG_IRON_7": 1,
+    "RAG_FULL_3": 1,
+    "rag_iron_002": 1
+  },
+  "EVAL_007": {
+    "RAG_DO_1": 1,
+    "RAG_IRON_2": 1,
+    "RAG_FULL_2": 1,
+    "rag_iron_002": 1,
+    "rag_iron_bioavailability_logic_001": 1,
+    "rag_iron_absorption_heme_001": 1
+  },
+  "EVAL_008": {
+    "rag_super_nutrients_001": 1
+  },
+  "EVAL_009": {
+    "RAG_MINERAL_1": 1,
+    "RAG_MINERAL_2": 1
+  },
+  "EVAL_010": {
+    "RAG3002": 1,
+    "goal_complementary_001": 1,
+    "RAG_BF_9": 1,
+    "RAG3001": 1
+  },
+  "EVAL_011": {
+    "RAG_INF_1": 1
+  },
+  "EVAL_012": {
+    "RAG_INF_2": 1
+  },
+  "EVAL_013": {
+    "RAG_INF_FULL_17": 1
+  },
+  "EVAL_015": {
+    "RAG_INF_11": 1,
+    "goal_family_pot_001": 1
+  },
+  "EVAL_016": {
+    "condition_toddler_001": 1,
+    "condition_picky_001": 1
+  },
+  "EVAL_017": {
+    "rag_behavioral_001": 1
+  },
+  "EVAL_027": {
+    "rag_lactose_intolerance_vs_cmpa_001": 1
+  },
+  "EVAL_028": {
+    "RAG_IRON_6": 1,
+    "RAG_IRON_5": 1,
+    "rag_iron_bioavailability_logic_001": 1,
+    "rag_iron_absorption_heme_001": 1,
+    "RAG_IRON_2": 1,
+    "RAG_FULL_2": 1,
+    "RAG_DO_1": 1,
+    "rag_iron_002": 1,
+    "RAG_IRON_3": 1,
+    "RAG_FULL_3": 1,
+    "RAG_IRON_7": 1
+  },
+  "EVAL_029": {
+    "rag_hypo_osmolar_ors_benefits_001": 1
+  },
+  "EVAL_030": {
+    "RAG3006": 1,
+    "condition_illness_001": 1,
+    "RAG_BF_13": 1,
+    "RAG_BF_14": 1,
+    "RAG_BF_10": 1,
+    "RAG_FULL_6": 1
+  },
+  "EVAL_031": {
+    "condition_preterm_002": 1,
+    "food_preterm_milk_001": 1
+  },
+  "EVAL_035": {
+    "condition_maternal_illness_001": 1,
+    "RAG_BF_27": 1
+  },
+  "EVAL_037": {
+    "rag_nut_allergy_specific_avoidance_001": 1
+  },
+  "EVAL_038": {
+    "rag_honey_infant_warning_001": 1
+  },
+  "EVAL_039": {
+    "rag_choking_hazard_foods_001": 1
+  },
+  "EVAL_040": {
+    "fssai_handler_safety_001": 1
+  },
+  "EVAL_041": {
+    "fssai_water_ice_safety_001": 1
+  },
+  "EVAL_042": {
+    "fssai_hygiene_food_handling_001": 1
+  },
+  "EVAL_043": {
+    "fssai_tiffin_safety_001": 1
+  },
+  "EVAL_048": {
+    "rag_mid_parental_height_formula_001": 1
+  },
+  "V2_NEW_001": {
+    "RAG_G1_13": 1,
+    "RAG_MICRO_1": 1
+  },
+  "V2_NEW_002": {
+    "RAG_FAT_1": 1
+  },
+  "V2_NEW_003": {
+    "rag_protein_001": 1
+  },
+  "V2_NEW_004": {
+    "RAG_FOLATE_2": 1
+  },
+  "V2_NEW_005": {
+    "icmr_2020_v2_fat_001": 1,
+    "RAG_PUFA_2": 1
+  },
+  "V2_NEW_006": {
+    "rag_trace_elements_001": 1
+  },
+  "V2_NEW_007": {
+    "RAG_PROTEIN_1": 1,
+    "RAG_GROUP_4": 1,
+    "RAG_G1_8": 1,
+    "RAG_GUIDE_4": 1,
+    "RAG_G1_9": 1
+  },
+  "V2_NEW_008": {
+    "RAG_MICRO_2": 1,
+    "rag_phytochemical_001": 1
+  },
+  "V2_NEW_009": {
+    "RAG_VITAMIN_2": 1
+  },
+  "V2_NEW_011": {
+    "condition_supertaster_001": 1
+  },
+  "V2_NEW_014": {
+    "food_colostrum_001": 1,
+    "RAG_BF_3": 1,
+    "food_colostrum_002": 1
+  },
+  "V2_NEW_015": {
+    "RAG_BF_10": 1,
+    "RAG_FULL_6": 1,
+    "RAG_BF_14": 1
+  },
+  "V2_NEW_016": {
+    "RAG_BF_4": 1,
+    "RAG_BF_21": 1
+  },
+  "V2_NEW_017": {
+    "rag_breastfeeding_attachment_signs_001": 1,
+    "condition_sore_nipple_002": 1
+  },
+  "V2_NEW_018": {
+    "RAG_BF_7": 1,
+    "RAG_FULL_8": 1,
+    "RAG_BF_20": 1,
+    "goal_breastfeeding_008": 1
+  },
+  "V2_NEW_020": {
+    "RAG_INF_FULL_7": 1,
+    "RAG_INF_FULL_6": 1
+  },
+  "V2_NEW_021": {
+    "RAG_ARF_2": 1,
+    "rag_arf_malting_logic_001": 1,
+    "rag_arf_001": 1,
+    "RAG_ARF_3": 1,
+    "RAG2001": 1,
+    "RAG_INF_FULL_14": 1,
+    "RAG_INF_FULL_15": 1,
+    "RAG_ARF_1": 1
+  },
+  "V2_NEW_022": {
+    "RAG_INF_FULL_3": 1
+  },
+  "V2_NEW_023": {
+    "RAG_INF_FULL_4": 1,
+    "RAG_EXTRA_1": 1
+  },
+  "V2_NEW_025": {
+    "food_breastmilk_002": 1
+  },
+  "V2_NEW_026": {
+    "rag_sesame_major_allergen_001": 1
+  },
+  "V2_NEW_027": {
+    "rag_ige_vs_non_ige_food_allergy_001": 1
+  },
+  "V2_NEW_028": {
+    "rag_hidden_milk_protein_sources_001": 1
+  },
+  "V2_NEW_030": {
+    "rag_iron_001": 1
+  },
+  "V2_NEW_031": {
+    "rag_hidden_hunger_definition_001": 1
+  },
+  "V2_NEW_033": {
+    "rag_malnutrition_classification_004": 1
+  },
+  "V2_NEW_034": {
+    "fssai_contamination_physical_001": 1
+  },
+  "V2_NEW_035": {
+    "fssai_hygiene_hands_001": 1
+  },
+  "V2_NEW_036": {
+    "fssai_utensils_environment_001": 1
+  },
+  "V2_NEW_037": {
+    "RAG_INF_FULL_10": 1,
+    "rag_food_poisoning_6fs_001": 1
+  },
+  "V2_NEW_039": {
+    "RAG_COOK_2": 1,
+    "RAG2003": 1
+  },
+  "V2_NEW_041": {
+    "icmr_2020_general_001": 1,
+    "icmr_2020_v2_general_002": 1
+  },
+  "V2_NEW_044": {
+    "rag_corrected_chronological_age_logic_001": 1
+  },
+  "V2_NEW_045": {
+    "rag_who_mgrs_001": 1
+  },
+  "V2_NEW_052": {
+    "RAG_PREG_6": 1
+  },
+  "V2_NEW_053": {
+    "RAG_INTRO_4": 1,
+    "RAG_G1_4": 1,
+    "RAG_GUIDELINE_2": 1,
+    "RAG_SCENARIO_4": 1,
+    "RAG_SCENARIO_5": 1
+  },
+  "V2_NEW_054": {
+    "rag_swelling_001": 1
+  },
+  "V2_NEW_055": {
+    "RAG_INF_8": 1
+  },
+  "V2_NEW_056": {
+    "rag_antinutrients_001": 1
+  }
+}
