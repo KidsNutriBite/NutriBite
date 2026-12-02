@@ -1,0 +1,3 @@
+# Preserve byte-verified release and review artifacts across Git checkouts.
+golden_dataset_v2/** -text
+evaluation_reports/** -text
