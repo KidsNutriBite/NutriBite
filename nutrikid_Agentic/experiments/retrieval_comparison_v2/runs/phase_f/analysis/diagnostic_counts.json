@@ -1,0 +1,60 @@
+{
+  "planned": 272,
+  "successful": 272,
+  "metrics": 1360,
+  "paired": 68,
+  "checkpoints": 272,
+  "verified_aggregate_cells": 200,
+  "short_rankings": [],
+  "reranking": {
+    "improved": 23,
+    "unchanged": 37,
+    "worsened": 5,
+    "mixed": 3
+  },
+  "misses_by_method": {
+    "dense": {
+      "top5": 4,
+      "top10": 3
+    },
+    "bm25": {
+      "top5": 14,
+      "top10": 13
+    },
+    "hybrid": {
+      "top5": 5,
+      "top10": 3
+    },
+    "hybrid_rerank": {
+      "top5": 2,
+      "top10": 1
+    }
+  },
+  "per_metric_reranking": {
+    "Recall@5": {
+      "up": 6,
+      "equal": 57,
+      "down": 5
+    },
+    "Recall@10": {
+      "up": 7,
+      "equal": 61,
+      "down": 0
+    },
+    "MRR@5": {
+      "up": 20,
+      "equal": 45,
+      "down": 3
+    },
+    "MRR@10": {
+      "up": 21,
+      "equal": 44,
+      "down": 3
+    },
+    "MAP@5": {
+      "up": 21,
+      "equal": 39,
+      "down": 8
+    }
+  }
+}

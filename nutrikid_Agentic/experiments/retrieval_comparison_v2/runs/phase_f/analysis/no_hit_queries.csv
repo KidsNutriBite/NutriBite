@@ -1,0 +1,26 @@
+method,query_id,question,category,gold_source_ids,first_gold_rank_in_unique_pool,miss_at_5,miss_at_10,first_returned_source
+dense,EVAL_013,Is it okay to give my baby food with added sugar before they turn two?,Age-Specific Feeding,RAG_INF_FULL_17,12,True,True,RAG_INF_1
+dense,V2_NEW_037,Why keep my child's food covered while it is waiting to be eaten?,Food Safety & Suitability,RAG_INF_FULL_10 | rag_food_poisoning_6fs_001,8,True,False,RAG_INF_13
+dense,V2_NEW_041,"When I look up nutrients for children, how do the EAR and RDA columns differ?","Growth, Development & Reference Data",icmr_2020_general_001 | icmr_2020_v2_general_002,23,True,True,icmr_2020_v2_protein_table_003
+dense,V2_NEW_053,"Even if my child eats enough of one staple food, why does variety still matter?",General Nutrition & Nutrients,RAG_INTRO_4 | RAG_G1_4 | RAG_GUIDELINE_2 | RAG_SCENARIO_4 | RAG_SCENARIO_5,14,True,True,RAG_INF_12
+bm25,EVAL_010,When should I start giving my baby solid foods in addition to breastfeeding?,Age-Specific Feeding,RAG3002 | goal_complementary_001 | RAG_BF_9 | RAG3001,6,True,False,RAG_BF_8
+bm25,EVAL_016,Why does my 2-year-old suddenly seem to eat less than before?,Age-Specific Feeding,condition_toddler_001 | condition_picky_001,,True,True,rag_honey_infant_warning_001
+bm25,EVAL_048,"Is there a way to estimate how tall my child might grow up to be, based on my and my partner's height?","Growth, Development & Reference Data",rag_mid_parental_height_formula_001,,True,True,RAG_GUIDE_1
+bm25,V2_NEW_001,"When I read about my child's diet, what is the difference between a macronutrient and a micronutrient?",General Nutrition & Nutrients,RAG_G1_13 | RAG_MICRO_1,,True,True,rag_hidden_hunger_definition_001
+bm25,V2_NEW_004,Which everyday plant foods can contribute folate to my child's meals?,General Nutrition & Nutrients,RAG_FOLATE_2,23,True,True,RAG_IRON_2
+bm25,V2_NEW_006,"What does iodine contribute to the body, and which foods provide it?",General Nutrition & Nutrients,rag_trace_elements_001,11,True,True,rag_catch_up_insulin_resistance_link_001
+bm25,V2_NEW_017,What signs can I look for to tell whether my baby is attached well at the breast?,Age-Specific Feeding,rag_breastfeeding_attachment_signs_001 | condition_sore_nipple_002,13,True,True,rag_isodense_formula_logic_001
+bm25,V2_NEW_020,"During a meal, what should I watch for in my baby, and how should I respond if they don't want more?",Age-Specific Feeding,RAG_INF_FULL_7 | RAG_INF_FULL_6,,True,True,RAG_GUIDELINE_1
+bm25,V2_NEW_023,"As my baby gets used to solids, how should I change the amount I offer?",Age-Specific Feeding,RAG_INF_FULL_4 | RAG_EXTRA_1,,True,True,goal_breastfeeding_006
+bm25,V2_NEW_036,Why should I avoid wrapping my child's snack directly in newspaper?,Food Safety & Suitability,fssai_utensils_environment_001,,True,True,fssai_tiffin_safety_001
+bm25,V2_NEW_037,Why keep my child's food covered while it is waiting to be eaten?,Food Safety & Suitability,RAG_INF_FULL_10 | rag_food_poisoning_6fs_001,24,True,True,fssai_hygiene_food_handling_001
+bm25,V2_NEW_039,My baby already eats egg. How can I include cooked egg in their complementary food?,Food Safety & Suitability,RAG_COOK_2 | RAG2003,13,True,True,rag_antinutrients_001
+bm25,V2_NEW_041,"When I look up nutrients for children, how do the EAR and RDA columns differ?","Growth, Development & Reference Data",icmr_2020_general_001 | icmr_2020_v2_general_002,16,True,True,rag_ige_vs_non_ige_food_allergy_001
+bm25,V2_NEW_052,My baby is a few months old. When does the period called the first thousand days begin and end?,"Growth, Development & Reference Data",RAG_PREG_6,12,True,True,food_colostrum_001
+hybrid,EVAL_028,What foods can help my child who has iron deficiency anemia?,Pediatric Conditions,RAG_IRON_6 | RAG_IRON_5 | rag_iron_bioavailability_logic_001 | rag_iron_absorption_heme_001 | RAG_IRON_2 | RAG_FULL_2 | RAG_DO_1 | rag_iron_002 | RAG_IRON_3 | RAG_FULL_3 | RAG_IRON_7,6,True,False,RAG_MINERAL_2
+hybrid,V2_NEW_036,Why should I avoid wrapping my child's snack directly in newspaper?,Food Safety & Suitability,fssai_utensils_environment_001,7,True,False,fssai_tiffin_safety_001
+hybrid,V2_NEW_037,Why keep my child's food covered while it is waiting to be eaten?,Food Safety & Suitability,RAG_INF_FULL_10 | rag_food_poisoning_6fs_001,12,True,True,fssai_hygiene_food_handling_001
+hybrid,V2_NEW_041,"When I look up nutrients for children, how do the EAR and RDA columns differ?","Growth, Development & Reference Data",icmr_2020_general_001 | icmr_2020_v2_general_002,21,True,True,icmr_2020_v2_protein_table_003
+hybrid,V2_NEW_053,"Even if my child eats enough of one staple food, why does variety still matter?",General Nutrition & Nutrients,RAG_INTRO_4 | RAG_G1_4 | RAG_GUIDELINE_2 | RAG_SCENARIO_4 | RAG_SCENARIO_5,18,True,True,RAG_G1_1
+hybrid_rerank,V2_NEW_037,Why keep my child's food covered while it is waiting to be eaten?,Food Safety & Suitability,RAG_INF_FULL_10 | rag_food_poisoning_6fs_001,6,True,False,RAG_INF_FULL_6
+hybrid_rerank,V2_NEW_041,"When I look up nutrients for children, how do the EAR and RDA columns differ?","Growth, Development & Reference Data",icmr_2020_general_001 | icmr_2020_v2_general_002,16,True,True,icmr_2020_v2_protein_table_003

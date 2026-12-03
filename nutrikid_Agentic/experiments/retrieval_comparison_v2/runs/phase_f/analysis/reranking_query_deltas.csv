@@ -1,0 +1,69 @@
+query_id,question,category,classification,hybrid_gold_ranks_at_10,reranked_gold_ranks_at_10,Recall@5,Recall@10,MRR@5,MRR@10,MAP@5
+EVAL_001,What food groups should I include in my child's meals for a balanced diet?,General Nutrition & Nutrients,improved,3|4|9,1|2|9,0.0,0.0,0.6666666666666666,0.6666666666666666,0.3888888888888889
+EVAL_003,Why is it good to give my child cereals and pulses (like rice and dal) together?,General Nutrition & Nutrients,improved,2,1,0.0,0.0,0.5,0.5,0.5
+EVAL_004,Why is fiber important for my child's digestion?,General Nutrition & Nutrients,improved,1|3|9,1|2|3,0.3333333333333333,0.0,0.0,0.0,0.4444444444444444
+EVAL_005,"Do all vitamins need to be eaten every day, or does my child's body store some of them?",General Nutrition & Nutrients,unchanged,1,1,0.0,0.0,0.0,0.0,0.0
+EVAL_006,Should I avoid giving my child tea around mealtimes?,General Nutrition & Nutrients,worsened,1|2|3,1|4|6,-0.25,0.0,0.0,0.0,-0.375
+EVAL_007,What foods should I pair with iron-rich foods to help my child absorb more iron?,General Nutrition & Nutrients,worsened,1|3|5|9,1|4|7|9,-0.16666666666666666,0.0,0.0,0.0,-0.12777777777777777
+EVAL_008,Which nutrients are highlighted together for children's brain health in the nutrition guide?,General Nutrition & Nutrients,unchanged,1,1,0.0,0.0,0.0,0.0,0.0
+EVAL_009,"Why do minerals like calcium, iron, and zinc matter for my child's growth?",General Nutrition & Nutrients,unchanged,1,1,0.0,0.0,0.0,0.0,0.0
+EVAL_010,When should I start giving my baby solid foods in addition to breastfeeding?,Age-Specific Feeding,mixed,3|4,2|7,-0.25,0.0,0.16666666666666666,0.16666666666666666,-0.08333333333333333
+EVAL_011,How many times a day at minimum should I offer complementary foods to my breastfed 6- to 8-month-old?,Age-Specific Feeding,unchanged,1,1,0.0,0.0,0.0,0.0,0.0
+EVAL_012,"For my breastfed baby aged 9–12 months, what is the minimum number of complementary feeds a day?",Age-Specific Feeding,unchanged,1,1,0.0,0.0,0.0,0.0,0.0
+EVAL_013,Is it okay to give my baby food with added sugar before they turn two?,Age-Specific Feeding,worsened,1,2,0.0,0.0,-0.5,-0.5,-0.5
+EVAL_015,By what age can my child start eating mashed versions of our regular family food?,Age-Specific Feeding,unchanged,1|2,1|2,0.0,0.0,0.0,0.0,0.0
+EVAL_016,Why does my 2-year-old suddenly seem to eat less than before?,Age-Specific Feeding,worsened,1|2,1|7,-0.5,0.0,0.0,0.0,-0.5
+EVAL_017,My toddler keeps refusing a new food. How many times might I need to offer it before they try it?,Age-Specific Feeding,unchanged,1,1,0.0,0.0,0.0,0.0,0.0
+EVAL_027,Is lactose intolerance the same thing as a milk allergy?,Allergies & Intolerances,unchanged,1,1,0.0,0.0,0.0,0.0,0.0
+EVAL_028,What foods can help my child who has iron deficiency anemia?,Pediatric Conditions,improved,6|7|9,1|2|3|4|6|7|8,0.36363636363636365,0.36363636363636365,1.0,0.8333333333333334,0.36363636363636365
+EVAL_029,"What is standard oral rehydration solution (ORS) made of, and why is the reduced-osmolarity version recommended for a child with diarrhea?",Pediatric Conditions,improved,2,1,0.0,0.0,0.5,0.5,0.5
+EVAL_030,"Should I keep breastfeeding my baby during diarrhea, and what does breast milk offer during illness?",Pediatric Conditions,mixed,1|2,1|6|8|9,-0.16666666666666666,0.3333333333333333,0.0,0.0,-0.16666666666666666
+EVAL_031,"Why are a preterm baby's nutrient stores a concern, and how does preterm milk differ from term milk?",Pediatric Conditions,unchanged,1|2,1|2,0.0,0.0,0.0,0.0,0.0
+EVAL_035,Can I continue breastfeeding if I have a viral fever?,Pediatric Conditions,unchanged,1|2,1|2,0.0,0.0,0.0,0.0,0.0
+EVAL_037,"If my child is allergic to one type of tree nut, do they need to avoid all nuts, or just the one they are allergic to?",Allergies & Intolerances,unchanged,1,1,0.0,0.0,0.0,0.0,0.0
+EVAL_038,Is it safe to give my 8-month-old baby honey?,Food Safety & Suitability,unchanged,1,1,0.0,0.0,0.0,0.0,0.0
+EVAL_039,"What foods are choking hazards for my toddler, and how can I make them safer?",Food Safety & Suitability,unchanged,1,1,0.0,0.0,0.0,0.0,0.0
+EVAL_040,What does the food-handling guidance say about smoking or chewing tobacco while preparing my child's food?,Food Safety & Suitability,unchanged,1,1,0.0,0.0,0.0,0.0,0.0
+EVAL_041,How can I make sure drinking water and ice are safe for my child?,Food Safety & Suitability,unchanged,1,1,0.0,0.0,0.0,0.0,0.0
+EVAL_042,How do I avoid cross-contamination between raw and cooked food when preparing my child's meals?,Food Safety & Suitability,unchanged,1,1,0.0,0.0,0.0,0.0,0.0
+EVAL_043,What principles can I use when putting together a school tiffin my child will want to finish?,Food Safety & Suitability,unchanged,1,1,0.0,0.0,0.0,0.0,0.0
+EVAL_048,"Is there a way to estimate how tall my child might grow up to be, based on my and my partner's height?","Growth, Development & Reference Data",improved,3,1,0.0,0.0,0.6666666666666666,0.6666666666666666,0.6666666666666666
+V2_NEW_001,"When I read about my child's diet, what is the difference between a macronutrient and a micronutrient?",General Nutrition & Nutrients,improved,3,1,0.0,0.0,0.6666666666666666,0.6666666666666666,0.3333333333333333
+V2_NEW_002,"Apart from providing energy, what does fat do in my child's diet?",General Nutrition & Nutrients,unchanged,1,1,0.0,0.0,0.0,0.0,0.0
+V2_NEW_003,"When I compare snack labels, how much energy does a gram of fat provide compared with a gram of protein or carbohydrate?",General Nutrition & Nutrients,improved,2,1,0.0,0.0,0.5,0.5,0.5
+V2_NEW_004,Which everyday plant foods can contribute folate to my child's meals?,General Nutrition & Nutrients,improved,3,1,0.0,0.0,0.6666666666666666,0.6666666666666666,0.6666666666666666
+V2_NEW_005,"Why do we need to get omega-3 fats from food, and what foods contain them?",General Nutrition & Nutrients,improved,2,1|4,0.5,0.5,0.5,0.5,0.5
+V2_NEW_006,"What does iodine contribute to the body, and which foods provide it?",General Nutrition & Nutrients,unchanged,1,1,0.0,0.0,0.0,0.0,0.0
+V2_NEW_007,"What does protein do for a growing child, and which foods besides meat can provide it?",General Nutrition & Nutrients,improved,1|3|5|7,1|2|5|7,0.0,0.0,0.0,0.0,0.06666666666666667
+V2_NEW_008,"I see the word antioxidant on food labels. What does it mean, and what is an example from a tomato?",General Nutrition & Nutrients,improved,2|5,1|2,0.0,0.0,0.5,0.5,0.55
+V2_NEW_009,Can preparing or cooking a food change the vitamins it provides to my child?,General Nutrition & Nutrients,improved,2,1,0.0,0.0,0.5,0.5,0.5
+V2_NEW_011,Broccoli tastes much more bitter to my child than it does to me. What might explain the difference?,Age-Specific Feeding,unchanged,1,1,0.0,0.0,0.0,0.0,0.0
+V2_NEW_014,"What is the first milk my newborn gets, and why is it valuable?",Age-Specific Feeding,unchanged,1,1,0.0,0.0,0.0,0.0,0.0
+V2_NEW_015,How can breast milk help protect my baby from infections?,Age-Specific Feeding,unchanged,1|2|3,1|2|3,0.0,0.0,0.0,0.0,0.0
+V2_NEW_016,How does a baby's frequent suckling affect milk supply?,Age-Specific Feeding,unchanged,1|2,1|2,0.0,0.0,0.0,0.0,0.0
+V2_NEW_017,What signs can I look for to tell whether my baby is attached well at the breast?,Age-Specific Feeding,improved,3|5,1|3,0.0,0.0,0.6666666666666666,0.6666666666666666,0.4666666666666667
+V2_NEW_018,Does an exclusively breastfed baby need water or juice in the first six months?,Age-Specific Feeding,mixed,1|2|6,2|4|5|7,0.25,0.25,-0.5,-0.5,-0.1
+V2_NEW_020,"During a meal, what should I watch for in my baby, and how should I respond if they don't want more?",Age-Specific Feeding,improved,2,1,0.0,0.0,0.5,0.5,0.25
+V2_NEW_021,"How is amylase-rich flour made from grain, and why add it to my baby's porridge?",Age-Specific Feeding,improved,1|2|3|4|5|6|9,1|2|3|4|5|6|7|8,0.0,0.125,0.0,0.0,0.0
+V2_NEW_022,My baby sometimes pushes food back out when first trying solids. What feeding skill are they still learning?,Age-Specific Feeding,worsened,1,2,0.0,0.0,-0.5,-0.5,-0.5
+V2_NEW_023,"As my baby gets used to solids, how should I change the amount I offer?",Age-Specific Feeding,improved,2,1,0.0,0.0,0.5,0.5,0.25
+V2_NEW_025,I heard that breast milk contains DHA. Which parts of a baby's development do these fats support?,Age-Specific Feeding,unchanged,1,1,0.0,0.0,0.0,0.0,0.0
+V2_NEW_026,"Is sesame allergy just another name for nut allergy, or is sesame a separate allergen?",Allergies & Intolerances,unchanged,1,1,0.0,0.0,0.0,0.0,0.0
+V2_NEW_027,How soon after eating might an IgE-mediated food reaction start compared with a non-IgE-mediated reaction?,Allergies & Intolerances,unchanged,1,1,0.0,0.0,0.0,0.0,0.0
+V2_NEW_028,My child has a confirmed milk-protein allergy. Which ingredient names on a label might mean the food contains milk protein?,Allergies & Intolerances,unchanged,1,1,0.0,0.0,0.0,0.0,0.0
+V2_NEW_030,What is the connection between iron deficiency and cravings for things like ice or earth?,Pediatric Conditions,unchanged,1,1,0.0,0.0,0.0,0.0,0.0
+V2_NEW_031,What do people mean when they call a child's micronutrient shortage hidden hunger?,Pediatric Conditions,unchanged,1,1,0.0,0.0,0.0,0.0,0.0
+V2_NEW_033,My preschooler's growth report mentions wasting and stunting. Which measurements distinguish them?,Pediatric Conditions,unchanged,1,1,0.0,0.0,0.0,0.0,0.0
+V2_NEW_034,What sorts of foreign objects count as physical contamination in food for my child?,Food Safety & Suitability,unchanged,1,1,0.0,0.0,0.0,0.0,0.0
+V2_NEW_035,How should my child wash their hands before eating?,Food Safety & Suitability,unchanged,1,1,0.0,0.0,0.0,0.0,0.0
+V2_NEW_036,Why should I avoid wrapping my child's snack directly in newspaper?,Food Safety & Suitability,improved,7,5,1.0,0.0,0.2,0.05714285714285714,0.2
+V2_NEW_037,Why keep my child's food covered while it is waiting to be eaten?,Food Safety & Suitability,improved,,6,0.0,0.5,0.0,0.16666666666666666,0.0
+V2_NEW_039,My baby already eats egg. How can I include cooked egg in their complementary food?,Food Safety & Suitability,improved,2|3,1|2,0.0,0.0,0.5,0.5,0.4166666666666667
+V2_NEW_041,"When I look up nutrients for children, how do the EAR and RDA columns differ?","Growth, Development & Reference Data",unchanged,,,0.0,0.0,0.0,0.0,0.0
+V2_NEW_044,"When discussing my premature baby's development, what does corrected age mean?","Growth, Development & Reference Data",unchanged,1,1,0.0,0.0,0.0,0.0,0.0
+V2_NEW_045,Which children were studied when WHO developed its child growth standards?,"Growth, Development & Reference Data",unchanged,1,1,0.0,0.0,0.0,0.0,0.0
+V2_NEW_052,My baby is a few months old. When does the period called the first thousand days begin and end?,"Growth, Development & Reference Data",improved,3,1,0.0,0.0,0.6666666666666666,0.6666666666666666,0.6666666666666666
+V2_NEW_053,"Even if my child eats enough of one staple food, why does variety still matter?",General Nutrition & Nutrients,improved,,4,0.2,0.2,0.25,0.25,0.05
+V2_NEW_054,"When I cook rice or pulses for a family meal, which increases more in size in the examples given?","Growth, Development & Reference Data",improved,2,1,0.0,0.0,0.5,0.5,0.5
+V2_NEW_055,How can introducing one new food at a time help me notice a reaction?,Allergies & Intolerances,unchanged,1,1,0.0,0.0,0.0,0.0,0.0
+V2_NEW_056,What happens during cooking to the trypsin inhibitors naturally present in legumes?,General Nutrition & Nutrients,unchanged,1,1,0.0,0.0,0.0,0.0,0.0

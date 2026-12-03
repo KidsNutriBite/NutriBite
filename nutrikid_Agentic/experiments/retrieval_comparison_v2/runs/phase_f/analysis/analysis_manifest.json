@@ -1,0 +1,23 @@
+{
+  "full_run_manifest_sha256": "6f536a30585e6d19e9ed99291b2c1e6ce21fe77e48797c9720e91b6565fed7cb",
+  "source_sha256": {
+    "phase_f_analysis.py": "abf005777ef2d151d9a2943d6e1614865c755ee97b9de9e8ec9bb2a578a4e213",
+    "phase_f_figures.py": "60d2890d4866cb65880466b502b9ab1f57447c26d1db66b36a8d2a324ee1c29d"
+  },
+  "matplotlib": "3.11.1",
+  "process_wall_seconds": 81.944,
+  "analysis_sha256": {
+    "category_retrieval_comparison.pdf": "3e8f2c5d0022751a242d53a7906ecaaf1441d1de2c547806143a7c85c9877d18",
+    "category_retrieval_comparison.png": "1d9830ded6d2f7837708d11003f2fad7794cfb7cb2dab0b35a96a3e86e14db00",
+    "comparative_retrieval_metrics.pdf": "f6574eb38760cfa18abe93ffec00876a059a09705e16be8b0854c327543dbf10",
+    "comparative_retrieval_metrics.png": "599edb5b74fa99075d2689fac5f72a4439a403d084f380fbd32636c8a5742faa",
+    "diagnostic_counts.json": "33051c18a746aae5f7b5703283dc5421992bc353c258d6baf6969c582e18fda4",
+    "large_gold_sets.csv": "52ddaa1f565637548b5e8bd6ee902ead3e1c4bbb1a454012e72b8887af9b9aab",
+    "method_deltas.csv": "d806a794315527977d4f61c7883f569d5c14b2b09f0cdd542bf081c6f036e6cb",
+    "no_hit_queries.csv": "99dee6de4eca34e9bc3f20842ecbfa863dd948f20c5c4377d63a923acde657f7",
+    "phase_f_results_report.md": "1fc0d609da8153bbacdadfbc42f849c4aa873aa430b0d11765d76678751e2883",
+    "query_level_failure_analysis.md": "aa4bb6e8e40961193f59aa813cf0deb8976136a0b09e6b1f2cbb5810ef549431",
+    "reranking_query_deltas.csv": "811923b8e0af0da3e73feee3c6995d78df0ae1382d602d287b277a4a550035e1",
+    "verification_report.md": "e262dfd37eea4b2621db9b3b4d15a90661af06acfe19b58913ad6d15920122a6"
+  }
+}

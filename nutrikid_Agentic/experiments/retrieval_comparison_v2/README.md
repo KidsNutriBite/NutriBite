@@ -1,6 +1,43 @@
-# Phase E · Canonical-source retrieval comparison
+# NutriBite comparative retrieval evaluation
 
 Run the commands below from `nutrikid_Agentic/experiments/retrieval_comparison_v2/` in PowerShell. The default input is the sibling frozen release `2.0-retrieval-frozen.1`. Membership comes from its ordered IDs and technical approval. The inherited case-level generation and clinical fields do not control selection.
+
+## Completed experiments
+
+Phase E supplied the tested evaluator and five-query smoke run. Phase F evaluated all 68 frozen queries with each of the four methods. All 272 executions succeeded and returned ten unique canonical sources. The offline checks covered 1,360 per-query metric values and the archived analysis verified 200 overall and subgroup metric cells. The five smoke queries have their own directory and contribute no additional observations to the full-run averages.
+
+| Method | Recall@5 | Recall@10 | MRR@5 | MRR@10 | MAP@5 |
+|---|---:|---:|---:|---:|---:|
+| Dense BGE + FAISS | 0.8193 | 0.8551 | 0.8505 | 0.8523 | 0.7372 |
+| BM25 | 0.6848 | 0.7031 | 0.6652 | 0.6676 | 0.5753 |
+| Hybrid | 0.8232 | 0.8644 | 0.7843 | 0.7889 | 0.7019 |
+| Hybrid with cross-encoder reranking | 0.8425 | 0.8978 | 0.9184 | 0.9208 | 0.7965 |
+
+The full-precision results are in [comparison.csv](runs/phase_f/comparison.csv). The [run directory](runs/phase_f/) holds raw child and canonical rankings, checkpoints, per-query metrics and subgroup tables. The [results report](runs/phase_f/analysis/phase_f_results_report.md) and [verification report](runs/phase_f/analysis/verification_report.md) document the analysis and figures. Historical child-position scores and these canonical-source scores are not directly comparable. Phase F measured technical retrieval performance. Generation evaluation and qualified clinical review remain pending.
+
+## Verify the archived experiments
+
+Use a full-history clone of this repository. The pinned historical commit is an ancestor of the integrated main branch. For a shallow clone, fetch the full history first with `git fetch --unshallow origin`. Follow the environment setup below, then run these read-only checks from this directory. Materialization only creates the isolated input directory if it is absent.
+
+```powershell
+.\.venv\Scripts\python.exe -B artifacts.py --materialize
+.\.venv\Scripts\python.exe -B verify_run.py --output smoke_validation
+.\.venv\Scripts\python.exe -B verify_run.py --output runs\phase_f
+@'
+import hashlib, json
+from pathlib import Path
+root = Path("runs/phase_f")
+analysis = root / "analysis"
+spec = json.loads((analysis / "analysis_manifest.json").read_bytes())
+files = {root / "manifest.json": spec["full_run_manifest_sha256"]}
+files.update({analysis / k: v for k, v in spec["analysis_sha256"].items()})
+files.update({Path(k): v for k, v in spec["source_sha256"].items()})
+for path, expected in files.items():
+    if hashlib.sha256(path.read_bytes()).hexdigest() != expected:
+        raise SystemExit(f"Checksum mismatch for {path}")
+print(f"Verified {len(files)} files against the analysis manifest.")
+'@ | .\.venv\Scripts\python.exe -B -
+```
 
 ## Local setup
 
@@ -48,13 +85,13 @@ The five preselected questions and rationales are in [config.json](config.json).
 
 To inspect the supplied run without inference, use `verify_run.py --output smoke_validation`. Smoke mode supports `--query-ids EVAL_003 EVAL_011` or another explicit selection of at most five frozen IDs. Use `--methods` for a method subset, `--benchmark` for a frozen **directory**, and `--corpus` for a directory holding the four binary-verified inputs. This release accepts only candidate depth 30. Changed selections, code, model files, environment versions or input identities require separate output directories.
 
-## Phase F command · prepared, separate authorization required
+## Reproduce the full run in a new directory
 
 ```powershell
-.\.venv\Scripts\python.exe -B run.py --full --methods dense bm25 hybrid hybrid_rerank --benchmark ..\golden_dataset_v2\frozen_retrieval_v2 --corpus inputs\historical --candidate-depth 30 --output runs\phase_f
+.\.venv\Scripts\python.exe -B run.py --full --methods dense bm25 hybrid hybrid_rerank --benchmark ..\golden_dataset_v2\frozen_retrieval_v2 --corpus inputs\historical --candidate-depth 30 --output runs\replication
 ```
 
-With complete coverage this schedules 272 query-method pairs and 1,360 metric values. Append `--resume --retries 1` to the same command after interruption. Phase E did not execute this command.
+This schedules 272 query-method pairs and 1,360 metric values. Append `--resume --retries 1` to the same command after interruption. Keep the archived Phase F run available for comparison.
 
 ## Ranking protocol
 
