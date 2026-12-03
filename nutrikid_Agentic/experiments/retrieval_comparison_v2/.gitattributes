@@ -1,0 +1,2 @@
+# Keep experimental evidence byte-identical on checkout, including empty result files.
+* -text

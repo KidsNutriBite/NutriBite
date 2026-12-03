@@ -1,0 +1,17 @@
+category,method,planned,successful,failed,unattempted,paired_denominator,Recall@5,Recall@10,MRR@5,MRR@10,MAP@5
+Age-Specific Feeding,dense,1,1,0,0,1,1.0,1.0,1.0,1.0,1.0
+Age-Specific Feeding,bm25,1,1,0,0,1,1.0,1.0,1.0,1.0,1.0
+Age-Specific Feeding,hybrid,1,1,0,0,1,1.0,1.0,1.0,1.0,1.0
+Age-Specific Feeding,hybrid_rerank,1,1,0,0,1,1.0,1.0,1.0,1.0,1.0
+Food Safety & Suitability,dense,1,1,0,0,1,1.0,1.0,1.0,1.0,1.0
+Food Safety & Suitability,bm25,1,1,0,0,1,1.0,1.0,0.5,0.5,0.5
+Food Safety & Suitability,hybrid,1,1,0,0,1,1.0,1.0,1.0,1.0,1.0
+Food Safety & Suitability,hybrid_rerank,1,1,0,0,1,1.0,1.0,1.0,1.0,1.0
+General Nutrition & Nutrients,dense,2,2,0,0,2,0.8333333333333333,0.8333333333333333,0.75,0.75,0.5833333333333333
+General Nutrition & Nutrients,bm25,2,2,0,0,2,0.75,0.8333333333333333,0.75,0.75,0.42500000000000004
+General Nutrition & Nutrients,hybrid,2,2,0,0,2,0.75,0.8333333333333333,0.75,0.75,0.4388888888888889
+General Nutrition & Nutrients,hybrid_rerank,2,2,0,0,2,0.6666666666666666,0.8333333333333333,1.0,1.0,0.625
+Pediatric Conditions,dense,1,1,0,0,1,0.2727272727272727,0.45454545454545453,1.0,1.0,0.2727272727272727
+Pediatric Conditions,bm25,1,1,0,0,1,0.09090909090909091,0.09090909090909091,0.5,0.5,0.045454545454545456
+Pediatric Conditions,hybrid,1,1,0,0,1,0.0,0.2727272727272727,0.0,0.16666666666666666,0.0
+Pediatric Conditions,hybrid_rerank,1,1,0,0,1,0.36363636363636365,0.6363636363636364,1.0,1.0,0.36363636363636365

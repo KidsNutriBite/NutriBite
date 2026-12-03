@@ -1,0 +1,25 @@
+{
+  "mode": "technical_smoke_only",
+  "requested_pairs": 20,
+  "successful_pairs": 20,
+  "metric_values": 100,
+  "short_successes": 0,
+  "failed_attempts": 0,
+  "paired_query_ids": [
+    "EVAL_003",
+    "EVAL_007",
+    "EVAL_011",
+    "EVAL_028",
+    "EVAL_039"
+  ],
+  "common_paired_count": 5,
+  "complete_across_selected_methods": true,
+  "latest_execution_seconds": 19.196656899992377,
+  "model_and_index_setup_seconds": 15.793950299965218,
+  "mean_retrieval_latency_ms_by_method": {
+    "dense": 41.05990000534803,
+    "bm25": 2.8953799977898598,
+    "hybrid": 28.2096000155434,
+    "hybrid_rerank": 327.97856002580374
+  }
+}

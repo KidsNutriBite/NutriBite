@@ -1,0 +1,8 @@
+.venv/
+inputs/
+__pycache__/
+*.pyc
+runs/
+*.sqlite*
+.run.lock
+
