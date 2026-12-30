@@ -1,0 +1,326 @@
+[
+  {
+    "scenario": "1_normal_ner",
+    "laao_enabled": false,
+    "concurrency": 10,
+    "total_requests": 100,
+    "elapsed_s": 0.15,
+    "rps": 666.31,
+    "p50_ms": 15.45,
+    "p95_ms": 16.11,
+    "p99_ms": 16.2,
+    "rejected_queue_full": 0,
+    "timeouts": 0,
+    "errors": 0,
+    "error_rate_pct": 0.0,
+    "controller_state": {}
+  },
+  {
+    "scenario": "1_normal_ner",
+    "laao_enabled": true,
+    "concurrency": 10,
+    "total_requests": 100,
+    "elapsed_s": 0.56,
+    "rps": 178.61,
+    "p50_ms": 61.94,
+    "p95_ms": 77.26,
+    "p99_ms": 77.43,
+    "rejected_queue_full": 0,
+    "timeouts": 0,
+    "errors": 0,
+    "error_rate_pct": 0.0,
+    "controller_state": {
+      "ner": {
+        "current_k": 6,
+        "active": 1,
+        "last_decision": {
+          "workload": "ner",
+          "previous_k": 5,
+          "new_k": 6,
+          "pressure": 0.0,
+          "smoothed_latency_ms": 0.0,
+          "queue_depth": 0,
+          "error_rate": 0.0,
+          "cpu_percent": 2.5,
+          "action": "increase",
+          "reason": "healthy(P=0.000)"
+        }
+      },
+      "rag": {
+        "current_k": 4,
+        "active": 1,
+        "last_decision": {
+          "workload": "rag",
+          "previous_k": 3,
+          "new_k": 4,
+          "pressure": 0.0,
+          "smoothed_latency_ms": 0.0,
+          "queue_depth": 0,
+          "error_rate": 0.0,
+          "cpu_percent": 2.5,
+          "action": "increase",
+          "reason": "healthy(P=0.000)"
+        }
+      },
+      "food_recognition": {
+        "current_k": 3,
+        "active": 1,
+        "last_decision": {
+          "workload": "food_recognition",
+          "previous_k": 2,
+          "new_k": 3,
+          "pressure": 0.0,
+          "smoothed_latency_ms": 0.0,
+          "queue_depth": 0,
+          "error_rate": 0.0,
+          "cpu_percent": 2.5,
+          "action": "increase",
+          "reason": "healthy(P=0.000)"
+        }
+      }
+    }
+  },
+  {
+    "scenario": "2_spike_ner",
+    "laao_enabled": false,
+    "concurrency": 50,
+    "total_requests": 200,
+    "elapsed_s": 0.071,
+    "rps": 2834.03,
+    "p50_ms": 15.79,
+    "p95_ms": 23.26,
+    "p99_ms": 23.49,
+    "rejected_queue_full": 0,
+    "timeouts": 0,
+    "errors": 0,
+    "error_rate_pct": 0.0,
+    "controller_state": {}
+  },
+  {
+    "scenario": "2_spike_ner",
+    "laao_enabled": true,
+    "concurrency": 50,
+    "total_requests": 200,
+    "elapsed_s": 0.278,
+    "rps": 719.84,
+    "p50_ms": 2.73,
+    "p95_ms": 132.28,
+    "p99_ms": 132.67,
+    "rejected_queue_full": 0,
+    "timeouts": 0,
+    "errors": 0,
+    "error_rate_pct": 0.0,
+    "controller_state": {
+      "ner": {
+        "current_k": 6,
+        "active": 1,
+        "last_decision": {
+          "workload": "ner",
+          "previous_k": 5,
+          "new_k": 6,
+          "pressure": 0.0,
+          "smoothed_latency_ms": 0.0,
+          "queue_depth": 0,
+          "error_rate": 0.0,
+          "cpu_percent": 4.7,
+          "action": "increase",
+          "reason": "healthy(P=0.000)"
+        }
+      },
+      "rag": {
+        "current_k": 4,
+        "active": 1,
+        "last_decision": {
+          "workload": "rag",
+          "previous_k": 3,
+          "new_k": 4,
+          "pressure": 0.0,
+          "smoothed_latency_ms": 0.0,
+          "queue_depth": 0,
+          "error_rate": 0.0,
+          "cpu_percent": 4.7,
+          "action": "increase",
+          "reason": "healthy(P=0.000)"
+        }
+      },
+      "food_recognition": {
+        "current_k": 3,
+        "active": 1,
+        "last_decision": {
+          "workload": "food_recognition",
+          "previous_k": 2,
+          "new_k": 3,
+          "pressure": 0.0,
+          "smoothed_latency_ms": 0.0,
+          "queue_depth": 0,
+          "error_rate": 0.0,
+          "cpu_percent": 4.7,
+          "action": "increase",
+          "reason": "healthy(P=0.000)"
+        }
+      }
+    }
+  },
+  {
+    "scenario": "3_mixed_workloads",
+    "laao_enabled": false,
+    "concurrency": 30,
+    "total_requests": 150,
+    "elapsed_s": 0.086,
+    "rps": 1749.86,
+    "p50_ms": 15.73,
+    "p95_ms": 22.71,
+    "p99_ms": 22.87,
+    "rejected_queue_full": 0,
+    "timeouts": 0,
+    "errors": 0,
+    "error_rate_pct": 0.0,
+    "controller_state": {}
+  },
+  {
+    "scenario": "3_mixed_workloads",
+    "laao_enabled": true,
+    "concurrency": 30,
+    "total_requests": 150,
+    "elapsed_s": 0.217,
+    "rps": 690.21,
+    "p50_ms": 34.64,
+    "p95_ms": 62.39,
+    "p99_ms": 63.59,
+    "rejected_queue_full": 18,
+    "timeouts": 0,
+    "errors": 0,
+    "error_rate_pct": 12.0,
+    "controller_state": {
+      "ner": {
+        "current_k": 6,
+        "active": 1,
+        "last_decision": {
+          "workload": "ner",
+          "previous_k": 5,
+          "new_k": 6,
+          "pressure": 0.0,
+          "smoothed_latency_ms": 0.0,
+          "queue_depth": 0,
+          "error_rate": 0.0,
+          "cpu_percent": 4.3,
+          "action": "increase",
+          "reason": "healthy(P=0.000)"
+        }
+      },
+      "rag": {
+        "current_k": 4,
+        "active": 1,
+        "last_decision": {
+          "workload": "rag",
+          "previous_k": 3,
+          "new_k": 4,
+          "pressure": 0.0,
+          "smoothed_latency_ms": 0.0,
+          "queue_depth": 0,
+          "error_rate": 0.0,
+          "cpu_percent": 4.3,
+          "action": "increase",
+          "reason": "healthy(P=0.000)"
+        }
+      },
+      "food_recognition": {
+        "current_k": 3,
+        "active": 1,
+        "last_decision": {
+          "workload": "food_recognition",
+          "previous_k": 2,
+          "new_k": 3,
+          "pressure": 0.0,
+          "smoothed_latency_ms": 0.0,
+          "queue_depth": 0,
+          "error_rate": 0.0,
+          "cpu_percent": 4.3,
+          "action": "increase",
+          "reason": "healthy(P=0.000)"
+        }
+      }
+    }
+  },
+  {
+    "scenario": "4_overload_ner",
+    "laao_enabled": false,
+    "concurrency": 60,
+    "total_requests": 180,
+    "elapsed_s": 0.055,
+    "rps": 3253.68,
+    "p50_ms": 15.87,
+    "p95_ms": 23.62,
+    "p99_ms": 23.87,
+    "rejected_queue_full": 0,
+    "timeouts": 0,
+    "errors": 0,
+    "error_rate_pct": 0.0,
+    "controller_state": {}
+  },
+  {
+    "scenario": "4_overload_ner",
+    "laao_enabled": true,
+    "concurrency": 60,
+    "total_requests": 180,
+    "elapsed_s": 0.147,
+    "rps": 1228.6,
+    "p50_ms": 4.09,
+    "p95_ms": 130.59,
+    "p99_ms": 131.39,
+    "rejected_queue_full": 0,
+    "timeouts": 0,
+    "errors": 0,
+    "error_rate_pct": 0.0,
+    "controller_state": {
+      "ner": {
+        "current_k": 6,
+        "active": 1,
+        "last_decision": {
+          "workload": "ner",
+          "previous_k": 5,
+          "new_k": 6,
+          "pressure": 0.0,
+          "smoothed_latency_ms": 0.0,
+          "queue_depth": 0,
+          "error_rate": 0.0,
+          "cpu_percent": 5.6,
+          "action": "increase",
+          "reason": "healthy(P=0.000)"
+        }
+      },
+      "rag": {
+        "current_k": 4,
+        "active": 1,
+        "last_decision": {
+          "workload": "rag",
+          "previous_k": 3,
+          "new_k": 4,
+          "pressure": 0.0,
+          "smoothed_latency_ms": 0.0,
+          "queue_depth": 0,
+          "error_rate": 0.0,
+          "cpu_percent": 5.6,
+          "action": "increase",
+          "reason": "healthy(P=0.000)"
+        }
+      },
+      "food_recognition": {
+        "current_k": 3,
+        "active": 1,
+        "last_decision": {
+          "workload": "food_recognition",
+          "previous_k": 2,
+          "new_k": 3,
+          "pressure": 0.0,
+          "smoothed_latency_ms": 0.0,
+          "queue_depth": 0,
+          "error_rate": 0.0,
+          "cpu_percent": 5.6,
+          "action": "increase",
+          "reason": "healthy(P=0.000)"
+        }
+      }
+    }
+  }
+]

@@ -1,6 +1,8 @@
 from fastapi import APIRouter, HTTPException
 from pydantic import BaseModel
 from typing import List, Dict, Any
+from app.laao.orchestrator import laao_orchestrator
+from app.laao.queues import QueueFullError, WorkloadTimeoutError
 
 router = APIRouter(prefix="/ner-demo", tags=["Live NER Demo"])
 
@@ -19,6 +21,15 @@ class NerExtractResponse(BaseModel):
 
 @router.post("/extract", response_model=NerExtractResponse, summary="Extract Entities (Live NER Demo)")
 async def extract_entities(payload: NerExtractRequest):
+    try:
+        return await laao_orchestrator.run_ner(_extract_entities_impl, payload)
+    except QueueFullError:
+        raise HTTPException(status_code=503, detail="NER workload queue is full")
+    except WorkloadTimeoutError:
+        raise HTTPException(status_code=504, detail="NER request timed out")
+
+
+async def _extract_entities_impl(payload: NerExtractRequest):
     """
     Live NER demo extraction. In a real system, this would call the loaded NER model.
     Here we implement a robust heuristic based on the NutriBite corpus for the demo.

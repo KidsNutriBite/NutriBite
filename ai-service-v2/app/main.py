@@ -9,16 +9,17 @@ from app.middleware.logging import RequestLoggingMiddleware
 from app.middleware.rate_limit import RateLimitMiddleware
 from app.middleware.jwt_auth import JWTAuthMiddleware
 from app.utils.logger import logger
+from app.laao.orchestrator import laao_orchestrator
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     # Startup hook
     logger.info("Starting up NutriBite AI Microservice V2...")
-    # Initialize DB pools, load models here in future phases
+    laao_orchestrator.start()
     yield
     # Shutdown hook
     logger.info("Shutting down NutriBite AI Microservice V2...")
-    # Clean up resources here in future phases
+    await laao_orchestrator.stop()
 
 app = FastAPI(
     title=settings.PROJECT_NAME,
@@ -57,6 +58,10 @@ async def root():
         "message": f"Welcome to {settings.PROJECT_NAME}",
         "docs": "/docs"
     }
+
+@app.get(f"{settings.API_V1_STR}/laao/status", tags=["LAAO"])
+async def laao_status():
+    return laao_orchestrator.status()
 
 if __name__ == "__main__":
     import uvicorn
